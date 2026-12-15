@@ -57,24 +57,24 @@
 
 /* ---------- Heading (yellow) ---------- */
 .header-banner h1 {
-  margin: 0 0 20px;
+  margin: 0 0 16px;
   max-width: 3.8em; /* stacks "HĪKOI / FOR HIM" */
   color: var(--PCF-Yellow, #EDFF4E);
   font-family: "Protest Strike", "Arial Black", sans-serif;
   font-weight: 400 !important;
   text-transform: uppercase;
   line-height: 0.95;
-  font-size: clamp(48px, 7vw, 108px);
+  font-size: clamp(40px, 6vw, 84px);
 }
 
 /* ---------- Tagline (white) ---------- */
 .header-banner .lump-1col p {
-  margin: 0 0 24px;
+  margin: 0 0 28px;
   color: var(--White, #FFF);
   font-family: Rollerscript;
   font-style: normal;
-  font-size: clamp(24px, 2.8vw, 42px);
-  line-height: 1.15;
+  font-size: clamp(20px, 2.2vw, 30px);
+  line-height: 1.2;
 }
 
 /* ---------- Button ---------- */
@@ -129,10 +129,10 @@
     aspect-ratio: 4 / 3;
   }
   .header-banner h1 {
-    font-size: clamp(48px, 14vw, 72px);
+    font-size: clamp(40px, 12vw, 60px);
   }
   .header-banner .lump-1col p {
-    font-size: clamp(24px, 6vw, 32px);
+    font-size: clamp(20px, 5.5vw, 26px);
   }
 }
 

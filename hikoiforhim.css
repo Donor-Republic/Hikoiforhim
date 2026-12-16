@@ -4,51 +4,62 @@
    2 columns already come from Funraisin.
    ========================================================= */
 
-/* Fonts - keep this @import at the very top of the custom CSS.
-   Rollerscript is a paid font: upload the licensed web font
-   and add its @font-face here. */
-@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Protest+Strike&display=swap");
+/* Fonts - keep these @imports at the very top of the custom CSS.
+   Google: Open Sans (incl. 800 for buttons) + Protest Strike.
+   Adobe kit: Rollerscript. */
+@import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700;800&family=Protest+Strike&display=swap");
 @import url("https://use.typekit.net/xcu3mll.css");
 
-/* ---------- Buttons ---------- */
-
-.btn.btn-primary {
-      border-radius: 80px;
-background: #4EFFE2;
-  display: flex;
-width: 160px;
-height: 54px;
-min-width: 160px;
-padding: 16px 30px;
-justify-content: center;
-align-items: center;
-color: var(--PCF-Dark-Grey, #3A3A36);
-text-align: center;
-font-family: "Open Sans";
-font-size: 16px;
-font-style: normal;
-font-weight: 800;
-line-height: 130%; /* 20.8px */
-text-transform: uppercase;
+/* Colours + font used throughout */
+:root {
+  --hfh-blue: #253A96;
+  --hfh-aqua: #4EFFE2;
+  --hfh-font: "Open Sans", Arial, sans-serif;
 }
-.btn.btn-secondary {
-   border-radius: 80px;
-border: 2px solid var(--White, #FFF);
-   display: flex;
-width: 160px;
-height: 54px;
-min-width: 160px;
-padding: 16px 30px;
-justify-content: center;
-align-items: center;
-color: var(--White, #FFF);
-text-align: center;
-font-family: "Open Sans";
-font-size: 16px;
-font-style: normal;
-font-weight: 800;
-line-height: 130%; /* 20.8px */
-text-transform: uppercase;
+
+/* ---------- Buttons ---------- */
+/* .btn-primary = solid aqua, .btn-secondary = white outline.
+   The search icon button inside "Find a friend" is left out. */
+
+.btn.btn-primary:not(:where(.input-group-btn .btn)),
+.btn.btn-secondary:not(:where(.input-group-btn .btn)) {
+  display: inline-flex !important;
+  justify-content: center;
+  align-items: center;
+  width: auto;
+  min-width: 160px;
+  height: 54px;
+  padding: 16px 30px !important;
+  border: 2px solid transparent !important;
+  border-radius: 80px !important;
+  font-family: var(--hfh-font) !important;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 800 !important;
+  line-height: 130% !important; /* 20.8px */
+  text-align: center;
+  text-transform: uppercase;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition: background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+.btn.btn-primary:not(:where(.input-group-btn .btn)) {
+  background: var(--hfh-aqua) !important;
+  border-color: var(--hfh-aqua) !important;
+  color: var(--PCF-Dark-Grey, #3A3A36) !important;
+}
+.btn.btn-secondary:not(:where(.input-group-btn .btn)) {
+  background: transparent !important;
+  border-color: var(--White, #FFF) !important;
+  color: var(--White, #FFF) !important;
+}
+.btn.btn-primary:not(:where(.input-group-btn .btn)):hover,
+.btn.btn-primary:not(:where(.input-group-btn .btn)):focus,
+.btn.btn-secondary:not(:where(.input-group-btn .btn)):hover,
+.btn.btn-secondary:not(:where(.input-group-btn .btn)):focus {
+  background: #FFFFFF !important;
+  border-color: #FFFFFF !important;
+  color: var(--hfh-blue) !important;
 }
 
 /* ---------- Nav and Header ---------- */
@@ -129,15 +140,15 @@ text-transform: uppercase;
 .funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary,
 .funraisin-desktop-nav .funraisin-secondary-nav a.btn-secondary {
   height: 50px;
-  min-height: 0;
-  font-size: 16px !important;
+  padding: 0 30px !important;
+  font-size: 16px;
   letter-spacing: 0.1em;
   transition: height .3s ease, background-color .2s ease, color .2s ease, border-color .2s ease;
 }
 /* Register - a little bigger, as in the design */
 .funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary {
   padding: 0 34px !important;
-  font-size: 18px !important;
+  font-size: 18px;
 }
 
 /* Login + Find a friend - header-only pills, white outline to match */
@@ -153,6 +164,7 @@ text-transform: uppercase;
   color: #FFFFFF !important;
   font-family: var(--hfh-font) !important;
   font-size: 16px !important;
+  font-weight: 800 !important;
   letter-spacing: 0.1em;
   line-height: 1 !important;
   text-transform: uppercase;
@@ -195,8 +207,10 @@ text-transform: uppercase;
 .funraisin-desktop-nav .navbar-form .input-group-btn button.btn {
   display: flex !important;
   align-items: center;
+  width: auto !important;
   height: auto !important;
   min-width: 0 !important;
+  background: none !important;
   padding: 0 !important;
   margin: 0 !important;
   border: 0 !important;
@@ -215,7 +229,9 @@ text-transform: uppercase;
   border-radius: 0 !important;
   box-shadow: none !important;
   color: #FFFFFF !important;
+  font-family: var(--hfh-font) !important;
   font-size: 16px !important;
+  font-weight: 800 !important;
   letter-spacing: 0.1em;
   transition: width .25s ease;
 }
@@ -296,6 +312,8 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
     padding: 0 18px !important;
     font-size: 14px !important;
   }
+  .funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary,
+  .funraisin-desktop-nav .funraisin-secondary-nav a.btn-secondary { min-width: 0; }
   .funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary { font-size: 15px !important; padding: 0 24px !important; }
   .funraisin-desktop-nav .navbar-form #header_kw { width: 124px !important; font-size: 14px !important; }
   .funraisin-desktop-nav .navbar-form .input-group:focus-within #header_kw { width: 160px !important; }
@@ -429,8 +447,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   margin: 0 0 16px;
   max-width: 3.8em; /* stacks "HĪKOI / FOR HIM" */
   color: var(--PCF-Yellow, #EDFF4E);
-   font-family: "Protest Strike", sans-serif;
-font-style: normal;
+  font-family: "Protest Strike", "Arial Black", sans-serif;
   font-weight: 400 !important;
   text-transform: uppercase;
   line-height: 0.95;
@@ -441,48 +458,13 @@ font-style: normal;
 .header-banner .lump-1col p {
   margin: 0 0 28px;
   color: var(--White, #FFF);
-   font-family: rollerscript-smooth, sans-serif;
-font-weight: 400;
-font-style: normal;
+  font-family: "rollerscript-smooth", cursive;
+  font-weight: 400;
   font-size: clamp(20px, 2.2vw, 30px);
   line-height: 1.2;
 }
 
-/* ---------- Button ---------- */
-.header-banner .lump_buttons .btn {
-  margin: 0;
-  padding: 14px 28px;
-  border: 0;
-  border-radius: 999px;
-  background: #4FF5DF;
-  color: #1B2A4A;
-  font-family: open-sans, sans-serif;
-font-weight: 700;
-font-style: normal;
-  font-size: 15px;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  transition: transform .15s ease, box-shadow .15s ease;
-}
-.header-banner .lump_buttons .btn:hover,
-.header-banner .lump_buttons .btn:focus {
-  background: #4FF5DF;
-  color: #1B2A4A;
-  transform: translateY(-2px);
-  box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
-}
-.header-banner .lump_buttons .btn:focus-visible {
-  outline: 3px solid var(--PCF-Yellow, #EDFF4E);
-  outline-offset: 3px;
-}
-
-/* ---------- Laptop and up (1024px+) ---------- */
-@media (min-width: 1024px) {
-  .header-banner .lump_buttons .btn {
-    padding: 16px 32px;
-    font-size: 16px;
-  }
-}
+/* Button - uses the site-wide .btn-primary style (Buttons section) */
 
 /* ---------- Phone (767px and below) - image above text ---------- */
 @media (max-width: 767px) {
@@ -506,9 +488,4 @@ font-style: normal;
   .header-banner .lump-1col p {
     font-size: clamp(20px, 5.5vw, 26px);
   }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .header-banner .lump_buttons .btn { transition: none; }
-  .header-banner .lump_buttons .btn:hover { transform: none; }
 }

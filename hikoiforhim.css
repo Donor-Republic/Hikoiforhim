@@ -17,6 +17,17 @@
   --hfh-font: "Open Sans", Arial, sans-serif;
 }
 
+/* ---------- Headings ---------- */
+
+h2, .h2 {
+   font-family: "Protest Strike";
+font-size: 32px;
+font-style: normal;
+font-weight: 400;
+line-height: 120%; 
+text-transform: uppercase;
+}
+
 /* ---------- Buttons ---------- */
 /* .btn-primary = solid aqua, .btn-secondary = white outline.
    The search icon button inside "Find a friend" is left out. */

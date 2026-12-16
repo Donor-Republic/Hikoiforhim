@@ -28,6 +28,14 @@ line-height: 120%;
 text-transform: uppercase;
 }
 
+body, p {
+   color: var(--Black, #000);
+   font-family: "Open Sans";
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+}
+
 /* ---------- Buttons ---------- */
 /* .btn-primary = solid aqua, .btn-secondary = white outline.
    The search icon button inside "Find a friend" is left out. */

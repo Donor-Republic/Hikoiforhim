@@ -10,6 +10,374 @@
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Protest+Strike&display=swap");
 @import url("https://use.typekit.net/xcu3mll.css");
 
+/* ---------- Buttons ---------- */
+
+.btn.btn-primary {
+      border-radius: 80px;
+background: #4EFFE2;
+  display: flex;
+width: 160px;
+height: 54px;
+min-width: 160px;
+padding: 16px 30px;
+justify-content: center;
+align-items: center;
+color: var(--PCF-Dark-Grey, #3A3A36);
+text-align: center;
+font-family: "Open Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 800;
+line-height: 130%; /* 20.8px */
+text-transform: uppercase;
+}
+.btn.btn-secondary {
+   border-radius: 80px;
+border: 2px solid var(--White, #FFF);
+   display: flex;
+width: 160px;
+height: 54px;
+min-width: 160px;
+padding: 16px 30px;
+justify-content: center;
+align-items: center;
+color: var(--White, #FFF);
+text-align: center;
+font-family: "Open Sans";
+font-size: 16px;
+font-style: normal;
+font-weight: 800;
+line-height: 130%; /* 20.8px */
+text-transform: uppercase;
+}
+
+/* ---------- Nav and Header ---------- */
+
+/* ===== DESKTOP (1025px and up) ===== */
+
+/* Let the nav stick to the whole page, not just its wrapper */
+@media (min-width: 1025px) {
+  .funraisin-header-wrapper { display: contents !important; }
+}
+
+.funraisin-desktop-nav {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: var(--hfh-blue) !important;
+  transition: box-shadow .3s ease;
+}
+.funraisin-desktop-nav .funraisin-header-nav,
+.funraisin-desktop-nav .primary-nav-container {
+  background: var(--hfh-blue) !important;
+}
+.funraisin-desktop-nav .primary-nav-container {
+  padding: 28px 0 26px !important;
+  transition: padding .3s ease;
+}
+
+/* Wider container, logo left / menus right */
+.funraisin-desktop-nav .primary-nav-container > .container {
+  justify-content: space-between;
+  gap: 32px;
+  width: 100% !important;
+  max-width: 1440px;
+  padding: 0 clamp(24px, 3.5vw, 56px) !important;
+}
+.funraisin-desktop-nav .primary-nav-container > .container::before,
+.funraisin-desktop-nav .primary-nav-container > .container::after { display: none !important; }
+.funraisin-desktop-nav .primary-nav-container > .container > [class*="col-"] {
+  float: none !important;
+  width: auto !important;
+  padding: 0 !important;
+}
+.funraisin-desktop-nav .primary-nav-container > .container > [class*="col-"]:last-child {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+}
+.funraisin-desktop-nav .primary-nav-container .row {
+  display: flex;
+  justify-content: flex-end;
+}
+
+/* Logo */
+.funraisin-desktop-nav .site-logo { display: block; }
+.funraisin-desktop-nav .site-logo img {
+  display: block;
+  width: auto !important;
+  max-width: none;
+  height: 68px;
+  transition: height .3s ease;
+}
+
+/* ---- Top row: Find a friend, Donate, Register, Login ---- */
+.funraisin-desktop-nav .funraisin-secondary-nav {
+  float: none !important;
+  padding: 0 !important;
+}
+.funraisin-desktop-nav .funraisin-secondary-nav .navbar-nav {
+  gap: 14px;
+  float: none !important;
+}
+.funraisin-desktop-nav .funraisin-secondary-nav .navbar-nav > li {
+  float: none !important;
+  padding: 0 !important;
+}
+
+/* Button size in the header (colours come from the BUTTONS section) */
+.funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary,
+.funraisin-desktop-nav .funraisin-secondary-nav a.btn-secondary {
+  height: 50px;
+  min-height: 0;
+  font-size: 16px !important;
+  letter-spacing: 0.1em;
+  transition: height .3s ease, background-color .2s ease, color .2s ease, border-color .2s ease;
+}
+/* Register - a little bigger, as in the design */
+.funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary {
+  padding: 0 34px !important;
+  font-size: 18px !important;
+}
+
+/* Login + Find a friend - header-only pills, white outline to match */
+.funraisin-desktop-nav .funraisin-secondary-nav a.btn-login,
+.funraisin-desktop-nav .funraisin-secondary-nav .navbar-form .input-group {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  height: 50px;
+  padding: 0 26px !important;
+  border: 2px solid #FFFFFF !important;
+  border-radius: 999px !important;
+  color: #FFFFFF !important;
+  font-family: var(--hfh-font) !important;
+  font-size: 16px !important;
+  letter-spacing: 0.1em;
+  line-height: 1 !important;
+  text-transform: uppercase;
+  transition: height .3s ease, background-color .2s ease, color .2s ease;
+}
+.funraisin-desktop-nav .funraisin-secondary-nav a.btn-login:hover,
+.funraisin-desktop-nav .funraisin-secondary-nav a.btn-login:focus {
+  background: #FFFFFF !important;
+  color: var(--hfh-blue) !important;
+}
+
+/* Login - user icon */
+.funraisin-desktop-nav .funraisin-secondary-nav a.btn-login { gap: 10px; }
+.funraisin-desktop-nav .funraisin-secondary-nav a.btn-login .fa-user {
+  color: inherit !important;
+  font-size: 18px;
+}
+
+/* Find a friend - icon on the left, field grows when you click in
+   (same behaviour as Ride for Youth) */
+.funraisin-desktop-nav .funraisin-secondary-nav .navbar-form {
+  padding: 0 !important;
+  border: 0 !important;
+  box-shadow: none !important;
+}
+.funraisin-desktop-nav .funraisin-secondary-nav .navbar-form .input-group {
+  flex-direction: row !important; /* Funraisin reverses it */
+  gap: 10px;
+  padding: 0 22px !important;
+}
+.funraisin-desktop-nav .funraisin-secondary-nav .navbar-form .input-group:focus-within {
+  background: #FFFFFF !important;
+}
+.funraisin-desktop-nav .navbar-form .input-group-btn {
+  order: -1;
+  display: flex !important;
+  width: auto !important;
+  border: 0 !important;
+}
+.funraisin-desktop-nav .navbar-form .input-group-btn button.btn {
+  display: flex !important;
+  align-items: center;
+  height: auto !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #FFFFFF !important;
+  font-size: 19px !important;
+  line-height: 1 !important;
+}
+.funraisin-desktop-nav .navbar-form #header_kw {
+  width: 148px !important;
+  height: auto !important;
+  padding: 2px 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  color: #FFFFFF !important;
+  font-size: 16px !important;
+  letter-spacing: 0.1em;
+  transition: width .25s ease;
+}
+.funraisin-desktop-nav .navbar-form #header_kw::placeholder {
+  color: #FFFFFF !important;
+  opacity: 1;
+  text-transform: uppercase;
+}
+/* When typing - white pill, blue text, wider field */
+.funraisin-desktop-nav .navbar-form .input-group:focus-within #header_kw {
+  width: 200px !important;
+  outline: none;
+  color: var(--hfh-blue) !important;
+  letter-spacing: 0.02em;
+}
+.funraisin-desktop-nav .navbar-form .input-group:focus-within #header_kw::placeholder { color: rgba(37, 58, 150, .45) !important; }
+.funraisin-desktop-nav .navbar-form .input-group:focus-within button.btn { color: var(--hfh-blue) !important; }
+
+/* ---- Main menu: Home, About, Organisations... ---- */
+.funraisin-desktop-nav .funraisin-primary-nav {
+  float: none !important;
+  margin-top: 22px;
+  transition: margin .3s ease;
+}
+.funraisin-desktop-nav .funraisin-primary-nav .navbar-nav {
+  gap: 40px;
+  float: none !important;
+}
+.funraisin-desktop-nav .funraisin-primary-nav .navbar-nav > li {
+  float: none !important;
+}
+.funraisin-desktop-nav .funraisin-primary-nav .navbar-nav > li > a {
+  padding: 4px 0 !important;
+  border-bottom: 2px solid transparent;
+  color: #FFFFFF !important;
+  font-family: var(--hfh-font) !important;
+  font-size: 20px !important;
+  font-weight: 400 !important;
+  line-height: 1.2 !important;
+  transition: border-color .2s ease;
+}
+.funraisin-desktop-nav .funraisin-primary-nav .navbar-nav > li > a:hover,
+.funraisin-desktop-nav .funraisin-primary-nav .navbar-nav > li > a:focus,
+.funraisin-desktop-nav .funraisin-primary-nav .navbar-nav > li > a.active:not(:has(.fa-home)) {
+  border-bottom-color: var(--hfh-aqua);
+}
+.funraisin-desktop-nav .funraisin-primary-nav .fa-home {
+  font-size: 22px;
+}
+
+/* Keyboard focus */
+.funraisin-desktop-nav a:focus-visible,
+.funraisin-desktop-nav button:focus-visible {
+  outline: 3px solid var(--PCF-Yellow, #EDFF4E) !important;
+  outline-offset: 3px;
+}
+
+/* ---- Compressed (after scrolling) ---- */
+body.hfh-scrolled .funraisin-desktop-nav { box-shadow: 0 6px 20px rgba(10, 20, 60, .3); }
+body.hfh-scrolled .funraisin-desktop-nav .primary-nav-container { padding: 12px 0 !important; }
+body.hfh-scrolled .funraisin-desktop-nav .site-logo img { height: 48px; }
+body.hfh-scrolled .funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary,
+body.hfh-scrolled .funraisin-desktop-nav .funraisin-secondary-nav a.btn-secondary,
+body.hfh-scrolled .funraisin-desktop-nav .funraisin-secondary-nav a.btn-login,
+body.hfh-scrolled .funraisin-desktop-nav .funraisin-secondary-nav .navbar-form .input-group { height: 40px; }
+body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10px; }
+
+/* ---- Laptop (1025px - 1279px) - tighter so it all fits ---- */
+@media (min-width: 1025px) and (max-width: 1279px) {
+  .funraisin-desktop-nav .site-logo img { height: 52px; }
+  body.hfh-scrolled .funraisin-desktop-nav .site-logo img { height: 40px; }
+  .funraisin-desktop-nav .funraisin-secondary-nav .navbar-nav { gap: 10px; }
+  .funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary,
+  .funraisin-desktop-nav .funraisin-secondary-nav a.btn-secondary,
+  .funraisin-desktop-nav .funraisin-secondary-nav a.btn-login,
+  .funraisin-desktop-nav .funraisin-secondary-nav .navbar-form .input-group {
+    height: 44px;
+    padding: 0 18px !important;
+    font-size: 14px !important;
+  }
+  .funraisin-desktop-nav .funraisin-secondary-nav a.btn-primary { font-size: 15px !important; padding: 0 24px !important; }
+  .funraisin-desktop-nav .navbar-form #header_kw { width: 124px !important; font-size: 14px !important; }
+  .funraisin-desktop-nav .navbar-form .input-group:focus-within #header_kw { width: 160px !important; }
+  .funraisin-desktop-nav .funraisin-primary-nav .navbar-nav { gap: 28px; }
+  .funraisin-desktop-nav .funraisin-primary-nav .navbar-nav > li > a { font-size: 17px !important; }
+}
+
+/* ===== TABLET + PHONE (1024px and below) - Funraisin's mobile header ===== */
+@media (max-width: 1024px) {
+  .funraisin-mobile-nav {
+    height: 72px !important;
+    background: var(--hfh-blue) !important;
+    transition: height .3s ease, box-shadow .3s ease;
+  }
+  .funraisin-mobile-nav .funraisin-header-nav {
+    flex-wrap: nowrap !important;
+    height: 100% !important;
+    padding: 0 16px !important;
+  }
+  /* Hamburger + Login take only what they need, logo gets the rest */
+  .funraisin-mobile-nav .funraisin-header-nav > .col-xs-3 {
+    flex: 0 0 auto;
+    width: auto !important;
+    padding: 0 !important;
+  }
+  .funraisin-mobile-nav .funraisin-header-nav > .col-xs-6 {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 0 14px !important;
+  }
+  /* Space under the fixed bar so the banner isn't hidden (Funraisin reserves 120px) */
+  .funraisin-header-wrapper {
+    min-height: 0 !important;
+    padding-top: 72px !important;
+  }
+
+  .funraisin-mobile-nav .site-logo img {
+    display: inline-block;
+    max-width: 100%;
+    max-height: 40px;
+    transition: max-height .3s ease;
+  }
+  .funraisin-mobile-nav .c-hamburger span,
+  .funraisin-mobile-nav .c-hamburger span::before,
+  .funraisin-mobile-nav .c-hamburger span::after,
+  .funraisin-mobile-nav .right-close span,
+  .funraisin-mobile-nav .right-close span::before,
+  .funraisin-mobile-nav .right-close span::after {
+    background-color: #FFFFFF !important;
+  }
+  .funraisin-mobile-nav .col-xs-3.text-right a {
+    margin: 0 !important;
+    color: #FFFFFF !important;
+    font-family: var(--hfh-font);
+    font-size: 15px;
+  }
+
+  /* Compressed */
+  body.hfh-scrolled .funraisin-mobile-nav {
+    height: 60px !important;
+    box-shadow: 0 4px 16px rgba(10, 20, 60, .3);
+  }
+  body.hfh-scrolled .funraisin-mobile-nav .site-logo img { max-height: 32px; }
+}
+
+/* Tablet - room for a bigger logo */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .funraisin-mobile-nav { height: 88px !important; }
+  .funraisin-header-wrapper {
+    padding-top: 88px !important;
+  }
+  .funraisin-mobile-nav .funraisin-header-nav { padding: 0 28px !important; }
+  .funraisin-mobile-nav .site-logo img { max-height: 54px; }
+  body.hfh-scrolled .funraisin-mobile-nav { height: 68px !important; }
+  body.hfh-scrolled .funraisin-mobile-nav .site-logo img { max-height: 42px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .funraisin-desktop-nav *,
+  .funraisin-mobile-nav * { transition: none !important; }
+}
+
 /* ---------- Layout ---------- */
 
 /* No blue padding (Funraisin adds 80px top/bottom at 1024px and below) */

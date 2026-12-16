@@ -8,6 +8,7 @@
    Rollerscript is a paid font: upload the licensed web font
    and add its @font-face here. */
 @import url("https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;700&family=Protest+Strike&display=swap");
+@import url("https://use.typekit.net/xcu3mll.css");
 
 /* ---------- Layout ---------- */
 
@@ -60,7 +61,8 @@
   margin: 0 0 16px;
   max-width: 3.8em; /* stacks "HĪKOI / FOR HIM" */
   color: var(--PCF-Yellow, #EDFF4E);
-  font-family: "Protest Strike", "Arial Black", sans-serif;
+   font-family: protest-strike, sans-serif;
+font-style: normal;
   font-weight: 400 !important;
   text-transform: uppercase;
   line-height: 0.95;
@@ -71,8 +73,9 @@
 .header-banner .lump-1col p {
   margin: 0 0 28px;
   color: var(--White, #FFF);
-  font-family: Rollerscript;
-  font-style: normal;
+   font-family: rollerscript-smooth, sans-serif;
+font-weight: 400;
+font-style: normal;
   font-size: clamp(20px, 2.2vw, 30px);
   line-height: 1.2;
 }
@@ -85,8 +88,9 @@
   border-radius: 999px;
   background: #4FF5DF;
   color: #1B2A4A;
-  font-family: "Open Sans", Arial, sans-serif;
-  font-weight: 700;
+  font-family: open-sans, sans-serif;
+font-weight: 700;
+font-style: normal;
   font-size: 15px;
   letter-spacing: 0.04em;
   text-transform: uppercase;

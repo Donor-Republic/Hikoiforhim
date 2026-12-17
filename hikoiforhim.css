@@ -651,7 +651,10 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 /* ---------- Leaderboard Section ---------- */
 
 .leaderboard .lump-tabs {
-  padding: 48px 44px 44px !important;
+  float: none !important;
+  max-width: 632px;
+  margin: 0 auto !important;
+  padding: 48px 46px 46px !important;
 }
 .leaderboard .tab-pane {
   padding: 0 !important;
@@ -681,7 +684,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   background: none !important;
   color: #8E9BD0 !important;
   font-family: var(--hfh-font, "Open Sans", Arial, sans-serif) !important;
-  font-size: 20px;
+  font-size: 19px;
   font-weight: 700;
   text-align: center;
 }
@@ -741,7 +744,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   object-fit: cover;
 }
 
-/* Name (+ "By ..." line on team / organisation pages) */
+/* Name */
 .leaderboard .profilename {
   flex: 1 1 auto;
   width: auto !important;
@@ -752,14 +755,13 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   margin: 0 !important;
   color: var(--PCF-Dark-Grey, #3A3A36) !important;
   font-family: var(--hfh-font, "Open Sans", Arial, sans-serif) !important;
-  font-size: 18px;
+  font-size: 16px;
   font-weight: 700;
   line-height: 1.3;
 }
+/* Hide the "By ..." line */
 .leaderboard .profilename p {
-  margin: 4px 0 0 !important;
-  font-size: 14px;
-  line-height: 1.3;
+  display: none;
 }
 
 /* Raised */
@@ -775,7 +777,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   margin: 0 !important;
   color: var(--PCF-Dark-Grey, #3A3A36) !important;
   font-family: var(--hfh-font, "Open Sans", Arial, sans-serif) !important;
-  font-size: 15px;
+  font-size: 14px;
   font-weight: 400;
   line-height: 1.6;
 }
@@ -784,7 +786,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 .leaderboard .leaderboardrow > a::after {
   content: "Donate";
   flex: 0 0 100px;
-  padding: 11px 0;
+  padding: 13px 0;
   border: 2px solid var(--PCF-Dark-Grey, #3A3A36);
   border-radius: 80px;
   color: var(--PCF-Dark-Grey, #3A3A36);
@@ -856,7 +858,6 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
     align-self: end;
   }
   .leaderboard .profilename h4 { font-size: 15px; }
-  .leaderboard .profilename p { font-size: 12px; }
   .leaderboard .raised {
     grid-column: 2;
     grid-row: 2;

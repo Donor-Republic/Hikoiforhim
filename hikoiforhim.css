@@ -37,11 +37,11 @@ text-transform: uppercase;
 
 h3, .h3 {
    color: var(--PCF-Dark-Blue, #233E99);
-font-family: "Open Sans";
-font-size: 20px;
+font-family: "Protest Strike";
+font-size: 34px;
 font-style: normal;
 font-weight: 400;
-line-height: 130%; /* 26px */
+line-height: 120%; /* 40.8px */
 text-transform: uppercase;
    margin-top: 0px;
    margin-bottom: -10px;

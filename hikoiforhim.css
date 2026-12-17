@@ -35,6 +35,19 @@ text-transform: uppercase;
    
 }
 
+h3, .h3 {
+   color: var(--PCF-Dark-Blue, #233E99);
+font-family: "Open Sans";
+font-size: 20px;
+font-style: normal;
+font-weight: 400;
+line-height: 130%; /* 26px */
+text-transform: uppercase;
+   margin-top: 0px;
+   margin-bottom: -10px;
+   
+}
+
 body, p {
    color: var(--Black, #000);
    font-family: "Open Sans";

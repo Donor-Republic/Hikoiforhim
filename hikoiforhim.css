@@ -647,3 +647,233 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
     object-position: center;
   }
 }
+
+/* ---------- Leaderboard Section ---------- */
+
+.leaderboard .lump-tabs {
+  padding: 48px 44px 44px !important;
+}
+.leaderboard .tab-pane {
+  padding: 0 !important;
+}
+
+/* ---------- Tabs - Individuals + Teams (Organisations hidden) ---------- */
+.leaderboard .nav-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  margin: 0 0 36px !important;
+  padding: 0 !important;
+  border: 0 !important;
+}
+.leaderboard .nav-tabs li {
+  margin: 0 !important;
+  border: 0 !important;
+}
+.leaderboard .nav-tabs li:nth-child(3) { display: none; }
+.leaderboard .nav-tabs li a {
+  min-width: 145px;
+  margin: 0 !important;
+  padding: 8px 16px 12px !important;
+  border: 0 !important;
+  border-bottom: 3px solid #8E9BD0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  color: #8E9BD0 !important;
+  font-family: var(--hfh-font, "Open Sans", Arial, sans-serif) !important;
+  font-size: 20px;
+  font-weight: 700;
+  text-align: center;
+}
+.leaderboard .nav-tabs li.active a {
+  border-bottom-color: var(--hfh-blue, #253A96) !important;
+  color: var(--hfh-blue, #253A96) !important;
+}
+
+/* ---------- Rows - yellow / white ---------- */
+.leaderboard .leaderboardrow {
+  position: relative;
+  margin: 0 !important;
+  background: var(--PCF-Yellow, #EDFF4E) !important;
+}
+.leaderboard .leaderboardrow:nth-child(even) {
+  background: #FFFFFF !important;
+}
+.leaderboard .leaderboardrow > a {
+  display: flex !important;
+  align-items: center;
+  gap: 20px;
+  min-height: 88px;
+  padding: 14px 18px 14px 40px !important;
+  color: var(--PCF-Dark-Grey, #3A3A36) !important;
+  text-decoration: none !important;
+}
+
+/* Rank - navy tab, rounded bottom-right corner */
+.leaderboard .rank {
+  top: 0;
+  left: 0;
+  z-index: 1;
+  min-width: 27px;
+  padding: 3px 8px 4px 7px !important;
+  border-radius: 0 0 14px 0;
+  background: var(--hfh-blue, #253A96) !important;
+  color: #FFFFFF;
+  font-family: var(--hfh-font, "Open Sans", Arial, sans-serif);
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.leaderboard .rank::before { display: none; } /* Funraisin's blue triangle */
+
+/* Photo - circle */
+.leaderboard .profileimage {
+  flex: 0 0 60px;
+  width: 60px !important;
+  padding: 0 !important;
+}
+.leaderboard .profileimage img {
+  display: block;
+  width: 60px !important;
+  height: 60px;
+  border-radius: 50%;
+  background: #FFFFFF;
+  object-fit: cover;
+}
+
+/* Name (+ "By ..." line on team / organisation pages) */
+.leaderboard .profilename {
+  flex: 1 1 auto;
+  width: auto !important;
+  min-width: 0;
+  padding: 0 !important;
+}
+.leaderboard .profilename h4 {
+  margin: 0 !important;
+  color: var(--PCF-Dark-Grey, #3A3A36) !important;
+  font-family: var(--hfh-font, "Open Sans", Arial, sans-serif) !important;
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+.leaderboard .profilename p {
+  margin: 4px 0 0 !important;
+  font-size: 14px;
+  line-height: 1.3;
+}
+
+/* Raised */
+.leaderboard .raised {
+  flex: 0 0 auto;
+  width: auto !important;
+  min-width: 80px;
+  padding: 0 !important;
+  text-align: center;
+}
+.leaderboard .raised p,
+.leaderboard .raised h3 {
+  margin: 0 !important;
+  color: var(--PCF-Dark-Grey, #3A3A36) !important;
+  font-family: var(--hfh-font, "Open Sans", Arial, sans-serif) !important;
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* Donate - the whole row already links to the fundraiser's page */
+.leaderboard .leaderboardrow > a::after {
+  content: "Donate";
+  flex: 0 0 100px;
+  padding: 11px 0;
+  border: 2px solid var(--PCF-Dark-Grey, #3A3A36);
+  border-radius: 80px;
+  color: var(--PCF-Dark-Grey, #3A3A36);
+  font-family: var(--hfh-font, "Open Sans", Arial, sans-serif);
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1;
+  text-align: center;
+  text-transform: uppercase;
+  transition: background-color .2s ease, color .2s ease;
+}
+.leaderboard .leaderboardrow > a:hover::after,
+.leaderboard .leaderboardrow > a:focus-visible::after {
+  background: var(--PCF-Dark-Grey, #3A3A36);
+  color: #FFFFFF;
+}
+
+/* ---------- View all (added by Custom JS) ---------- */
+.leaderboard .height-40,
+.leaderboard .lump_leaderboard_buttons:not(:has(a, button)) {
+  display: none;
+}
+.leaderboard .lb-viewall {
+  clear: both;
+  padding-top: 36px;
+  text-align: center;
+}
+
+/* ---------- Tablet (1024px and below) ---------- */
+@media (max-width: 1024px) {
+  .leaderboard .lump-tabs { padding: 36px 28px 32px !important; }
+  .leaderboard .nav-tabs { margin-bottom: 28px !important; }
+}
+
+/* ---------- Phone (767px and below) ----------
+   Name on top, "Raised $x" underneath, so long names have room */
+@media (max-width: 767px) {
+  .leaderboard .lump-tabs { padding: 28px 12px 28px !important; }
+  .leaderboard .nav-tabs { gap: 12px; margin-bottom: 20px !important; }
+  .leaderboard .nav-tabs li a {
+    min-width: 110px;
+    padding: 6px 10px 10px !important;
+    font-size: 16px;
+  }
+  .leaderboard .leaderboardrow > a {
+    display: grid !important;
+    grid-template-columns: 40px 1fr 76px;
+    column-gap: 10px;
+    row-gap: 2px;
+    min-height: 72px;
+    padding: 12px 10px 12px 30px !important;
+  }
+  .leaderboard .rank {
+    min-width: 22px;
+    padding: 2px 6px 3px 6px !important;
+    border-radius: 0 0 10px 0;
+    font-size: 12px;
+  }
+  .leaderboard .profileimage {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    width: 40px !important;
+  }
+  .leaderboard .profileimage img { width: 40px !important; height: 40px; }
+  .leaderboard .profilename {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+  }
+  .leaderboard .profilename h4 { font-size: 15px; }
+  .leaderboard .profilename p { font-size: 12px; }
+  .leaderboard .raised {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: start;
+    display: flex !important;
+    gap: 4px;
+    min-width: 0;
+    text-align: left;
+  }
+  .leaderboard .raised p,
+  .leaderboard .raised h3 { font-size: 13px; line-height: 1.4; }
+  .leaderboard .leaderboardrow > a::after {
+    grid-column: 3;
+    grid-row: 1 / 3;
+    padding: 9px 0;
+    font-size: 12px;
+    letter-spacing: 0.05em;
+  }
+  .leaderboard .lb-viewall { padding-top: 24px; }
+}

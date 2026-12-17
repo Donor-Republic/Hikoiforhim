@@ -17,6 +17,10 @@
   --hfh-font: "Open Sans", Arial, sans-serif;
 }
 
+.container {
+    width: 1400px;
+}
+
 /* ---------- Headings ---------- */
 
 h2, .h2 {

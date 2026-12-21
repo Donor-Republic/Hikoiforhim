@@ -21,6 +21,10 @@
     width: 1400px;
 }
 
+.funraisin-toggle-nav ul li:hover a, .funraisin-toggle-nav ul li.active a, .nav>li>a.btn-primary:focus, .nav-tabs li.active, .causeHandlers .radio:hover, .causeHandlers .radio:focus, .causeHandlers .radio.selected, .registration-steps ul li.current, .funraisin-page-loggedin-toggle ul li a.active span, .funraisin-page-loggedin-toggle ul li a:hover span, .btn-primary.disabled:focus, .btn-primary.disabled:hover, .btn-primary:focus, .btn-primary:active:focus, .btn-primary:active, .btn-primary:active:hover, .btn-primary[disabled]:focus, .btn-primary[disabled]:hover {
+       background: var(--hfh-aqua) !important;
+}
+
 /* ---------- Headings ---------- */
 
 h2, .h2 {

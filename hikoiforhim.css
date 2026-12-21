@@ -1122,5 +1122,5 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
    color: #fff !important;
 }
 #JoinTeam {
-   padding-top: 0;
+   padding-top: 0 !important;
 }

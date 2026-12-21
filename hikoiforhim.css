@@ -1124,3 +1124,139 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 #JoinTeam {
    padding-top: 0 !important;
 }
+
+/* ---------- Popups / lightboxes (Next Steps, profile picture, etc.) ---------- */
+
+/* Page behind the popup - brand blue instead of grey */
+#LightboxPanel {
+  background-color: #253A96 !important;
+}
+
+/* Popup card */
+#popup {
+  border-radius: 20px;
+  box-shadow: 0 24px 60px rgba(16, 26, 72, 0.35);
+}
+#popup .panel {
+  border: 0;
+  border-radius: 20px;
+  overflow: hidden;
+  background: #FFFFFF;
+}
+/* Aqua accent bar along the top */
+#popup .panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 8px;
+  background: #4EFFE2;
+  z-index: 1;
+}
+
+/* Close - plain black X inside the top right corner */
+#popup .BtClose,
+#popup .BtClose.bg-primary {
+  position: absolute !important;
+  top: 18px !important;
+  right: 18px !important;
+  left: auto !important;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 40px !important;
+  height: 40px !important;
+  min-width: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  color: #000000 !important;
+  font-size: 22px !important;
+  line-height: 1 !important;
+  z-index: 5;
+  transition: background-color .2s;
+}
+#popup .BtClose:hover {
+  background: #EEF1F8 !important;
+  color: #000000 !important;
+}
+/* No blue ring when the popup opens and focuses the X */
+#popup .BtClose:focus {
+  outline: none !important;
+}
+#popup .BtClose i {
+  color: inherit !important;
+}
+
+/* Headings */
+#popup h2,
+#popup h3 {
+  color: #253A96;
+}
+
+/* Fields */
+#popup input[type="text"],
+#popup input[type="email"],
+#popup input[type="number"],
+#popup textarea,
+#popup select {
+  border: 2px solid #D3DAEE !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+  color: #3A3A36;
+  font-size: 16px;
+  transition: border-color .2s, box-shadow .2s;
+}
+#popup input[type="text"]:focus,
+#popup input[type="email"]:focus,
+#popup input[type="number"]:focus,
+#popup textarea:focus,
+#popup select:focus {
+  border-color: #253A96 !important;
+  box-shadow: 0 0 0 4px rgba(78, 255, 226, 0.45) !important;
+  outline: none;
+}
+
+/* Next / Save button - turns brand blue on hover so it stays visible on the white popup */
+#popup .btn.btn-primary:hover,
+#popup .btn.btn-primary:focus-visible,
+#popup .btn.btn-primary:active {
+  background: #253A96 !important;
+  border-color: #253A96 !important;
+  color: #FFFFFF !important;
+}
+
+/* Skip link */
+#popup #NextSteps a:not(.btn):not(.BtClose) {
+  color: #253A96;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+#popup #NextSteps a:not(.btn):not(.BtClose):hover,
+#popup #NextSteps a:not(.btn):not(.BtClose):focus-visible {
+  color: #3A3A36;
+}
+
+/* Step dots */
+#NextSteps .next-steps .slick-dots li button::before {
+  color: #C9D6E2 !important;
+  opacity: 1 !important;
+}
+#NextSteps .next-steps .slick-dots li.slick-active button::before {
+  color: #253A96 !important;
+}
+
+/* Phone */
+@media (max-width: 767px) {
+  #popup,
+  #popup .panel { border-radius: 16px; }
+  #popup .BtClose,
+  #popup .BtClose.bg-primary {
+    top: 12px !important;
+    right: 12px !important;
+  }
+}

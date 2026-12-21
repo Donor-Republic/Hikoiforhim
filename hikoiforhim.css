@@ -1293,7 +1293,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   position: relative;
   height: auto !important;
   min-height: 640px !important;
-  padding: 72px 0 148px;
+  padding: 72px 0 150px;
   background-color: #C9ECF0;
   background-position: center top;
   overflow: visible;
@@ -1343,9 +1343,8 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   width: 230px !important;
   height: 230px !important;
   object-fit: cover;
-  border: 6px solid #253A96 !important;
+  border: 0 !important;
   border-radius: 50%;
-  background: #FFFFFF;
 }
 
 /* Upload photo button - small navy camera circle on the photo (only shows when signed in) */
@@ -1405,7 +1404,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 #template-profile .funraisin-profile-header h1 {
   margin: 0 0 16px;
   font-family: "protest-strike", "Protest Strike", sans-serif !important;
-  font-size: 42px !important;
+  font-size: 38px !important;
   line-height: 1.05;
   color: #253A96 !important;
   text-transform: uppercase;
@@ -1414,7 +1413,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 #template-profile .funraisin-profile-header > p {
   margin: 0 0 22px;
   font-family: "Open Sans", Arial, sans-serif;
-  font-size: 19px;
+  font-size: 18px;
   font-weight: 700;
   line-height: 1.35;
 }
@@ -1448,15 +1447,15 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 34px;
-  height: 34px;
+  width: 30px;
+  height: 30px;
   margin: 0 !important;
   padding: 0;
   border: 0;
   border-radius: 50%;
   background: #EDFF4E !important;
   color: #253A96 !important;
-  font-size: 15px;
+  font-size: 14px;
   line-height: 1;
   transition: background-color .2s, color .2s, transform .2s;
 }
@@ -1475,13 +1474,9 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   font-family: "Font Awesome 6 Brands";
   font-weight: 400;
 }
-/* Team button */
+/* Team button - not in the design (the team shows in the My Team section) */
 #template-profile .share-page-icons .btn.btn-primary {
-  height: 34px !important;
-  min-width: 0 !important;
-  margin-left: 6px;
-  padding: 0 18px !important;
-  font-size: 13px !important;
+  display: none !important;
 }
 
 /* ---------- Scrolling "Tackle prostate cancer together." banner ---------- */
@@ -1491,7 +1486,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   right: 0;
   bottom: 0;
   z-index: 2;
-  height: 76px;
+  height: 70px;
   overflow: hidden;
   background: #EDFF4E;
   display: flex;
@@ -1505,40 +1500,22 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   will-change: transform;
   animation: hfh-ticker var(--hfh-ticker-time, 40s) linear infinite;
 }
-#template-profile .hfh-ticker:hover .hfh-ticker__track {
-  animation-play-state: paused;
-}
 #template-profile .hfh-ticker__item {
   display: inline-flex;
   align-items: center;
-  font-family: "rollerscript-smooth", "Rollerscript", cursive;
-  font-size: 32px;
+  font-family: "rollerscript-rough", "rollerscript-smooth", "Rollerscript", cursive;
+  font-size: 27px;
   line-height: 1;
+  letter-spacing: .02em;
   color: #253A96;
-}
-/* Triangle marks between each line, from the Hīkoi logo */
-#template-profile .hfh-ticker__mark {
-  display: inline-block;
-  width: 26px;
-  height: 26px;
-  margin: 0 28px;
-  background:
-    linear-gradient(135deg, #253A96 0 50%, transparent 50%) left top / 50% 50% no-repeat,
-    linear-gradient(-45deg, #4EFFE2 0 50%, transparent 50%) right bottom / 50% 50% no-repeat,
-    linear-gradient(45deg, #157DC0 0 50%, transparent 50%) left bottom / 50% 50% no-repeat;
-  animation: hfh-ticker-mark 6s ease-in-out infinite;
+  padding-right: 16px;
 }
 @keyframes hfh-ticker {
   from { transform: translateX(0); }
   to   { transform: translateX(-50%); }
 }
-@keyframes hfh-ticker-mark {
-  0%, 100% { transform: rotate(0deg); }
-  50%      { transform: rotate(90deg); }
-}
 @media (prefers-reduced-motion: reduce) {
-  #template-profile .hfh-ticker__track,
-  #template-profile .hfh-ticker__mark { animation: none; }
+  #template-profile .hfh-ticker__track { animation: none; }
 }
 
 /* ---------- Main area: story left, donation card right ---------- */
@@ -1702,348 +1679,4 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 /* Step tabs ($ / person / card) */
 #template-profile .sidebar-form-toggler-nav {
   margin: 0 auto 22px;
-  max-width: 220px;
-}
-#template-profile #sidebar-form-toggler {
-  display: flex;
-  margin: 0;
-  padding: 0;
-  border: 0 !important;
-  border-radius: 0 !important;
-  background: none !important;
-}
-#template-profile #sidebar-form-toggler li {
-  flex: 1 1 0;
-  width: auto;
-  padding: 0 2px;
-  float: none;
-}
-#template-profile #sidebar-form-toggler a {
-  display: block;
-  padding: 6px 0 8px;
-  border: 0 !important;
-  border-bottom: 2px solid #D3DAEE !important;
-  border-radius: 0 !important;
-  background: none !important;
-  color: #B4BED6 !important;
-  font-family: "Open Sans", Arial, sans-serif;
-  font-size: 20px;
-  font-weight: 800;
-  line-height: 1.2;
-}
-#template-profile #sidebar-form-toggler a.active {
-  border-bottom: 3px solid #253A96 !important;
-  color: #253A96 !important;
-}
-
-/* Headings in the form */
-#template-profile #ProfileDonationForm h4 {
-  margin: 0 0 14px;
-  font-family: "Open Sans", Arial, sans-serif !important;
-  font-size: 17px !important;
-  font-weight: 700 !important;
-  color: #253A96 !important;
-  text-transform: none !important;
-  letter-spacing: 0 !important;
-}
-
-/* Dollar handles - stacked cards with the amount in a circle */
-#template-profile .donationHandlers {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  margin: 0 0 18px;
-}
-#template-profile .donationHandlers .copy-text,
-#template-profile .donationHandlers .arrow-top {
-  display: none !important;
-}
-#template-profile .donationHandlers .radio {
-  width: 100%;
-  margin: 0 !important;
-  padding: 0 !important;
-  float: none;
-  border: 0 !important;
-  background: none !important;
-}
-#template-profile .donationHandlers .radio-text {
-  display: block;
-  padding: 0;
-  border: 1px solid #8E9BD0;
-  border-radius: 14px;
-  background: transparent !important;
-  cursor: pointer;
-  text-decoration: none;
-  transition: border-color .2s, background-color .2s;
-}
-#template-profile .donationHandlers .radio-wrap {
-  display: flex !important;
-  align-items: center;
-  gap: 18px;
-  padding: 14px 16px;
-  text-align: left;
-}
-#template-profile .donationHandlers .radio-amount {
-  order: -1;
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
-  flex: 0 0 72px;
-  width: 72px;
-  height: 72px;
-  border: 3px solid #6F84C5;
-  border-radius: 50%;
-  background: transparent;
-  color: #253A96 !important;
-  font-family: "Open Sans", Arial, sans-serif;
-  font-size: 18px;
-  font-weight: 800;
-  transition: background-color .2s, border-color .2s, color .2s;
-}
-#template-profile .donationHandlers .radio-amount span {
-  color: inherit !important;
-}
-#template-profile .donationHandlers .radio-copy {
-  display: block !important;
-  font-family: "Open Sans", Arial, sans-serif;
-  font-size: 17px;
-  font-weight: 400;
-  line-height: 1.3;
-  color: #253A96 !important;
-}
-#template-profile .donationHandlers .radio:hover .radio-text {
-  border-color: #253A96;
-  background: #FFFFFF !important;
-}
-#template-profile .donationHandlers .radio.selected .radio-text {
-  border-color: #253A96;
-  background: #FFFFFF !important;
-}
-#template-profile .donationHandlers .radio.selected .radio-amount {
-  border-color: #157DC0;
-  background: #157DC0;
-  color: #FFFFFF !important;
-}
-
-/* Own amount */
-#template-profile #ProfileDonationForm .input-group {
-  display: flex;
-  width: 100%;
-}
-#template-profile #ProfileDonationForm .input-group-addon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  width: 34px;
-  padding: 0;
-  border: 0 !important;
-  border-radius: 4px 0 0 4px;
-  background: #253A96 !important;
-  color: #FFFFFF !important;
-  font-size: 18px;
-  font-weight: 800;
-}
-#template-profile #ProfileDonationForm .form-control,
-#template-profile #ProfileDonationForm #d_amount_free.bg-primary {
-  height: 46px;
-  border: 1px solid #A9B4D4 !important;
-  border-radius: 0 4px 4px 0;
-  background: #FFFFFF !important;
-  box-shadow: none !important;
-  color: #3A3A36 !important;
-  font-family: "Open Sans", Arial, sans-serif;
-  font-size: 17px;
-}
-#template-profile #ProfileDonationForm .form-control:focus {
-  border-color: #253A96 !important;
-  box-shadow: 0 0 0 3px rgba(78, 255, 226, 0.5) !important;
-}
-#template-profile #ProfileDonationForm .form-control::placeholder { color: #5C5D61; }
-
-/* Once / Monthly */
-#template-profile #donation_frequency_toggle {
-  display: flex;
-  margin: 0 !important;
-  padding: 4px !important;
-  border: 1.5px solid #253A96;
-  border-radius: 30px;
-  background: #FFFFFF;
-}
-#template-profile #donation_frequency_toggle li {
-  flex: 1 1 0;
-  width: auto;
-  margin: 0 !important;
-  padding: 0;
-  border: 0 !important;
-  border-radius: 30px;
-  background: transparent !important;
-}
-#template-profile #donation_frequency_toggle li label {
-  display: block;
-  margin: 0;
-  padding: 8px 0;
-  font-family: "Open Sans", Arial, sans-serif;
-  font-size: 15px;
-  font-weight: 700;
-  color: #253A96;
-  cursor: pointer;
-}
-#template-profile #donation_frequency_toggle li.active {
-  background: #253A96 !important;
-}
-#template-profile #donation_frequency_toggle li.active label {
-  color: #FFFFFF;
-}
-
-/* Donate / Next buttons */
-#template-profile #ProfileDonationForm .btn-next,
-#template-profile #ProfileDonationForm button[type="submit"] {
-  display: flex !important;
-  align-items: center;
-  justify-content: center;
-  width: 100%;
-  height: 54px;
-  margin-top: 6px;
-  border: 0 !important;
-  border-radius: 40px !important;
-  background: #4EFFE2 !important;
-  color: #3A3A36 !important;
-  font-family: "Open Sans", Arial, sans-serif;
-  font-size: 16px !important;
-  font-weight: 800 !important;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  transition: background-color .2s, color .2s;
-}
-#template-profile #ProfileDonationForm .btn-next:hover,
-#template-profile #ProfileDonationForm .btn-next:focus-visible,
-#template-profile #ProfileDonationForm button[type="submit"]:hover {
-  background: #253A96 !important;
-  color: #FFFFFF !important;
-}
-
-/* Card logos + secure note (added by the footer script) */
-#template-profile .hfh-pay {
-  margin-top: 22px;
-  text-align: center;
-}
-#template-profile .hfh-pay__logos {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 18px;
-  font-size: 34px;
-  line-height: 1;
-}
-#template-profile .hfh-pay__logos .fa-cc-visa { color: #1A1F71; }
-#template-profile .hfh-pay__logos .fa-cc-mastercard { color: #EB001B; }
-#template-profile .hfh-pay__logos .fa-google-pay,
-#template-profile .hfh-pay__logos .fa-apple-pay { color: #111111; font-size: 40px; }
-#template-profile .hfh-pay__note {
-  margin: 12px 0 0;
-  font-family: "Open Sans", Arial, sans-serif;
-  font-size: 13px;
-  color: #3A3A36;
-}
-#template-profile .hfh-pay__note i {
-  margin-right: 8px;
-  color: #253A96;
-}
-
-/* ---------- Team ---------- */
-#template-profile #Members {
-  padding: 80px 0 !important;
-  background: #B2E2E8 !important;
-}
-#template-profile #Members h2,
-#template-profile #Donations h2 {
-  margin: 0 0 40px;
-  padding: 0 !important;
-  font-family: "protest-strike", "Protest Strike", sans-serif !important;
-  font-size: 42px !important;
-  line-height: 1.1;
-  text-transform: uppercase;
-}
-#template-profile #Members h2 { color: #253A96 !important; }
-#template-profile #MembersBlock,
-#template-profile #Donors {
-  height: auto !important;
-}
-#template-profile #MembersBlock {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: center;
-  gap: 22px;
-}
-#template-profile #MembersBlock .clear { display: none; }
-/* Funraisin lays these out with a grid script - put them back in the flow */
-#template-profile #MembersBlock .member,
-#template-profile #Donors .donation {
-  position: static !important;
-  top: auto !important;
-  left: auto !important;
-  transform: none !important;
-}
-#template-profile #MembersBlock .member {
-  flex: 0 0 256px;
-  width: 256px;
-  padding: 0 !important;
-  float: none;
-  text-decoration: none;
-}
-#template-profile #MembersBlock .member-filter { display: none; }
-#template-profile #MembersBlock .panel {
-  position: relative;
-  height: 100%;
-  margin: 0;
-  padding: 58px 22px 20px !important;
-  border: 0;
-  border-radius: 14px;
-  overflow: hidden;
-  background: #FFFFFF;
-  box-shadow: 0 8px 22px rgba(16, 26, 72, 0.12);
-  transition: transform .2s, box-shadow .2s;
-}
-#template-profile #MembersBlock .panel::before {
-  content: "";
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 40px;
-  background: #157DC0;
-}
-#template-profile #MembersBlock .member:hover .panel {
-  transform: translateY(-4px);
-  box-shadow: 0 14px 30px rgba(16, 26, 72, 0.18);
-}
-#template-profile #MembersBlock .profile-image-frame { padding-top: 0 !important; }
-#template-profile #MembersBlock .profile-image {
-  width: 84px !important;
-  height: 84px !important;
-  border-radius: 50%;
-  object-fit: cover;
-}
-#template-profile #MembersBlock h3 {
-  margin: 14px 0 16px;
-  font-family: "Open Sans", Arial, sans-serif !important;
-  font-size: 18px !important;
-  font-weight: 700 !important;
-  color: #3A3A36 !important;
-  text-transform: none !important;
-}
-#template-profile #MembersBlock .profilename .col-sm-12 {
-  float: none;
-  padding: 0;
-}
-#template-profile #MembersBlock .progress {
-  display: block !important;
-  height: 12px;
-  margin: 0;
-  border: 1px solid #253A96;
-  border-radius: 20px;
-  background: #FFFFFF;
-  box-shadow: none;
-}
-#template-profile #MembersBlock .progress-bar {
-  background: #157DC0 !important;
+  max-width:

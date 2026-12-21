@@ -1159,8 +1159,8 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 #popup .BtClose,
 #popup .BtClose.bg-primary {
   position: absolute !important;
-  top: 18px !important;
-  right: 18px !important;
+  top: 14px !important;
+  right: 14px !important;
   left: auto !important;
   display: flex !important;
   align-items: center;
@@ -1187,14 +1187,21 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 #popup .BtClose:focus {
   outline: none !important;
 }
-#popup .BtClose i {
+#popup .BtClose i,
+#popup .BtClose span {
+  background: transparent !important;
   color: inherit !important;
 }
 
-/* Headings */
+/* Headings - extra room so the X never sits against the heading */
 #popup h2,
 #popup h3 {
   color: #253A96;
+}
+#popup #NextSteps h2,
+#popup #NextSteps h3 {
+  margin-top: 32px;
+  padding: 0 56px;
 }
 
 /* Fields */
@@ -1256,7 +1263,12 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   #popup .panel { border-radius: 16px; }
   #popup .BtClose,
   #popup .BtClose.bg-primary {
-    top: 12px !important;
-    right: 12px !important;
+    top: 10px !important;
+    right: 10px !important;
+  }
+  #popup #NextSteps h2,
+  #popup #NextSteps h3 {
+    margin-top: 40px;
+    padding: 0 8px;
   }
 }

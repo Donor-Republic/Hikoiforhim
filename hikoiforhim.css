@@ -1114,3 +1114,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   display: none !important;
 }
 
+.funraisin-account-tab-content .funraisin-form .section {
+    padding-bottom: 20px !important;
+}
+

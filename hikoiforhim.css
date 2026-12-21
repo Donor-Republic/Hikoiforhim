@@ -1109,3 +1109,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 .template-event-register .funraisin-account-tab-content {
     padding-bottom: 40px;
 }
+
+.registration-steps #terms-panel {
+   display: none;
+}

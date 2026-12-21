@@ -1113,17 +1113,4 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 .terms-panel #terms-panel {
   display: none !important;
 }
-.terms-panel .bottom .row {
-  color: transparent;
-}
-.terms-panel .bottom .row .hfh-terms-label {
-  display: inline !important;
-  margin: 0 !important;
-  font-family: inherit !important;
-  font-size: inherit !important;
-  font-weight: 400 !important;
-  text-transform: none !important;
-  letter-spacing: normal !important;
-  color: #5C5D61;
-  cursor: pointer;
-}
+

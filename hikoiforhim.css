@@ -1279,6 +1279,6 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 }
 
 .funraisin-header {
-    background-size: auto;
-    background-position: top center;
+    background-size: auto !important;
+    background-position: top center !important;
 }

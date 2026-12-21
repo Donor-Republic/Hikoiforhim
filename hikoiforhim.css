@@ -27,6 +27,10 @@
    color: #000;
 }
 
+.funraisin-toggle-nav ul li.active, .nav-tabs>li.active>a, .nav-tabs>li.active>a:focus, .nav-tabs>li.active>a:hover, .causeHandlers .radio:hover a, .causeHandlers .radio:focus a, .causeHandlers .radio.selected a, .registration-steps ul li.current a, .profileSponsorForm label.bg-primary, .form-group label.bg-primary, .nav-tabs li.active, #donation_frequency_toggle li.bg-primary label, #amountdetails .donationHandlers.handlers5050 .radio:hover {
+   color: #000;
+}
+
 /* ---------- Headings ---------- */
 
 h2, .h2 {

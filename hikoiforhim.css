@@ -35,6 +35,11 @@
    font-size: 30px;
 }
 
+.nav-tabs {
+    border-bottom: none;
+    padding: 40px 0 40px;
+}
+
 .registration-steps ul li a {
    color: #000;
 }

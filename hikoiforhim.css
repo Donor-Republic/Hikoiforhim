@@ -21,6 +21,11 @@
     width: 1400px;
 }
 
+/* Hide the Once/Monthly toggle - one-off gifts only */
+#template-profile #frequencydetailslist {
+  display: none !important;
+}
+
 /* ---------- Headings ---------- */
 
 h2, .h2 {

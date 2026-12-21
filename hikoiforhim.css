@@ -1071,3 +1071,13 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
     font-size: 15px;
   }
 }
+
+/* ---------- Rego ---------- */
+
+.template-event-register .content h3 {
+    color: #000;
+}
+
+.template-event-register, p, .form-group label {
+    color: #000;
+}

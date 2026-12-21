@@ -1347,6 +1347,13 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   border-radius: 50%;
 }
 
+/* Default profile image (hands artwork) - show in full, no circle crop.
+   Uploaded photos keep the round crop. */
+#template-profile img.profile-image[src*="9c28f869d94450f9cff25585c282817c"] {
+  border-radius: 0 !important;
+  object-fit: contain !important;
+}
+
 /* Upload photo button - small navy camera circle on the photo (only shows when signed in) */
 #template-profile .profile-header .profile-image-frame {
   position: relative;

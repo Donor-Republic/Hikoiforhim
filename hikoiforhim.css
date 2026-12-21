@@ -1277,3 +1277,8 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 .loggedin-header:before, .profile-header:before {
    display: none;
 }
+
+.funraisin-header {
+    background-size: auto;
+    background-position: top center;
+}

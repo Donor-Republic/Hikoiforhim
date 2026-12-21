@@ -21,34 +21,6 @@
     width: 1400px;
 }
 
-.funraisin-toggle-nav ul li:hover a, .funraisin-toggle-nav ul li.active a, .nav>li>a.btn-primary:focus, .nav-tabs li.active, .causeHandlers .radio:hover, .causeHandlers .radio:focus, .causeHandlers .radio.selected, .registration-steps ul li.current, .funraisin-page-loggedin-toggle ul li a.active span, .funraisin-page-loggedin-toggle ul li a:hover span, .btn-primary.disabled:focus, .btn-primary.disabled:hover, .btn-primary:focus, .btn-primary:active:focus, .btn-primary:active, .btn-primary:active:hover, .btn-primary[disabled]:focus, .btn-primary[disabled]:hover {
-       background: var(--hfh-aqua) !important;
-   border-color: var(--hfh-aqua) !important;
-   color: #000;
-}
-
-.funraisin-toggle-nav ul li.active, .nav-tabs>li.active>a, .nav-tabs>li.active>a:focus, .nav-tabs>li.active>a:hover, .causeHandlers .radio:hover a, .causeHandlers .radio:focus a, .causeHandlers .radio.selected a, .registration-steps ul li.current a, .profileSponsorForm label.bg-primary, .form-group label.bg-primary, .nav-tabs li.active, #donation_frequency_toggle li.bg-primary label, #amountdetails .donationHandlers.handlers5050 .radio:hover {
-   color: #000;
-}
-
-.register-tabs .nav-tabs li h3 a, .register-tabs .nav-tabs li button {
-   font-size: 30px;
-}
-
-.nav-tabs {
-    border-bottom: none;
-    padding: 40px 0 40px;
-}
-
-.registration-steps ul li a {
-   color: #000;
-}
-
-.nav-tabs li a {
-   text-decoration: none;
-   color: #000;
-}
-
 /* ---------- Headings ---------- */
 
 h2, .h2 {
@@ -1098,10 +1070,41 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 
 /* ---------- Rego ---------- */
 
+.funraisin-toggle-nav ul li:hover a, .funraisin-toggle-nav ul li.active a, .nav>li>a.btn-primary:focus, .nav-tabs li.active, .causeHandlers .radio:hover, .causeHandlers .radio:focus, .causeHandlers .radio.selected, .registration-steps ul li.current, .funraisin-page-loggedin-toggle ul li a.active span, .funraisin-page-loggedin-toggle ul li a:hover span, .btn-primary.disabled:focus, .btn-primary.disabled:hover, .btn-primary:focus, .btn-primary:active:focus, .btn-primary:active, .btn-primary:active:hover, .btn-primary[disabled]:focus, .btn-primary[disabled]:hover {
+       background: var(--hfh-aqua) !important;
+   border-color: var(--hfh-aqua) !important;
+   color: #000;
+}
+
+.funraisin-toggle-nav ul li.active, .nav-tabs>li.active>a, .nav-tabs>li.active>a:focus, .nav-tabs>li.active>a:hover, .causeHandlers .radio:hover a, .causeHandlers .radio:focus a, .causeHandlers .radio.selected a, .registration-steps ul li.current a, .profileSponsorForm label.bg-primary, .form-group label.bg-primary, .nav-tabs li.active, #donation_frequency_toggle li.bg-primary label, #amountdetails .donationHandlers.handlers5050 .radio:hover {
+   color: #000;
+}
+
+.register-tabs .nav-tabs li h3 a, .register-tabs .nav-tabs li button {
+   font-size: 30px;
+}
+
+.nav-tabs {
+   
+}
+
+.registration-steps ul li a {
+   color: #000;
+}
+
+.nav-tabs li a {
+   text-decoration: none;
+   color: #000;
+}
+
 .template-event-register .content h3 {
     color: #000;
 }
 
 .template-event-register, p, .form-group label {
     color: #000;
+}
+
+.template-event-register .funraisin-account-tab-content {
+    padding-bottom: 40px;
 }

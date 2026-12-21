@@ -1272,3 +1272,8 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
     padding: 0 8px;
   }
 }
+/* ---------- Hikoi for him ---------- */
+
+.loggedin-header:before, .profile-header:before {
+   display: none;
+}

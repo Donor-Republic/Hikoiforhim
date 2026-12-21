@@ -1282,3 +1282,945 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
     background-size: auto !important;
     background-position: top center !important;
 }
+
+/* =====================================================
+   Hīkoi for Him - Fundraiser profile page
+   Scoped to the profile template (body#template-profile).
+   ===================================================== */
+
+/* ---------- Header ---------- */
+#template-profile .profile-header {
+  position: relative;
+  height: auto !important;
+  min-height: 640px !important;
+  padding: 72px 0 148px;
+  background-color: #C9ECF0;
+  background-position: center top;
+  overflow: visible;
+}
+#template-profile .profile-header > .container {
+  max-width: 1180px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 20px;
+  height: auto !important;
+}
+#template-profile .profile-header .vertical-align.height-full {
+  display: flex !important;
+  flex-wrap: nowrap !important;
+  align-items: center;
+  gap: 40px;
+  height: auto !important;
+  margin: 0;
+}
+#template-profile .profile-header .col-sm-3 {
+  flex: 0 0 auto;
+  width: auto;
+  padding: 0;
+  float: none;
+}
+#template-profile .profile-header .funraisin-profile-header {
+  flex: 0 1 560px;
+  width: auto;
+  min-width: 0;
+  max-width: 560px;
+  padding: 0;
+  float: none !important;
+  text-align: left;
+}
+
+/* Profile picture */
+#template-profile .profile-header .profile-image-frame {
+  width: 230px;
+  height: 230px;
+  margin: 0;
+}
+#template-profile .profile-header .profile-image-preview {
+  width: 100%;
+  height: 100%;
+}
+#template-profile .profile-header .profile-image {
+  width: 230px !important;
+  height: 230px !important;
+  object-fit: cover;
+  border: 6px solid #253A96 !important;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+
+/* Name + tagline */
+#template-profile .funraisin-profile-header h1 {
+  margin: 0 0 16px;
+  font-family: "protest-strike", "Protest Strike", sans-serif !important;
+  font-size: 42px !important;
+  line-height: 1.05;
+  color: #253A96 !important;
+  text-transform: uppercase;
+  letter-spacing: 0;
+}
+#template-profile .funraisin-profile-header > p {
+  margin: 0 0 22px;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.35;
+}
+#template-profile .funraisin-profile-header > p a,
+#template-profile .funraisin-profile-header > p a u {
+  color: #253A96 !important;
+  text-decoration: none;
+}
+#template-profile .funraisin-profile-header > p a:hover u {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+/* Share icons */
+#template-profile .share-page-icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+#template-profile .share-page-icons::before {
+  content: "Share my page";
+  flex: 0 0 100%;
+  margin-bottom: -2px;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #253A96;
+}
+#template-profile .share-page-icons .btn-social {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  margin: 0 !important;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: #EDFF4E !important;
+  color: #253A96 !important;
+  font-size: 15px;
+  line-height: 1;
+  transition: background-color .2s, color .2s, transform .2s;
+}
+#template-profile .share-page-icons .btn-social:hover,
+#template-profile .share-page-icons .btn-social:focus-visible {
+  background: #253A96 !important;
+  color: #EDFF4E !important;
+  transform: translateY(-2px);
+}
+#template-profile .share-page-icons .btn-social i {
+  color: inherit !important;
+}
+/* Twitter bird -> X logo */
+#template-profile .share-page-icons .share-twitter i::before {
+  content: "\e61b";
+  font-family: "Font Awesome 6 Brands";
+  font-weight: 400;
+}
+/* Team button */
+#template-profile .share-page-icons .btn.btn-primary {
+  height: 34px !important;
+  min-width: 0 !important;
+  margin-left: 6px;
+  padding: 0 18px !important;
+  font-size: 13px !important;
+}
+
+/* ---------- Scrolling "Tackle prostate cancer together." banner ---------- */
+#template-profile .hfh-ticker {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 2;
+  height: 76px;
+  overflow: hidden;
+  background: #EDFF4E;
+  display: flex;
+  align-items: center;
+}
+#template-profile .hfh-ticker__track {
+  display: flex;
+  flex: 0 0 auto;
+  align-items: center;
+  white-space: nowrap;
+  will-change: transform;
+  animation: hfh-ticker var(--hfh-ticker-time, 40s) linear infinite;
+}
+#template-profile .hfh-ticker:hover .hfh-ticker__track {
+  animation-play-state: paused;
+}
+#template-profile .hfh-ticker__item {
+  display: inline-flex;
+  align-items: center;
+  font-family: "rollerscript-smooth", "Rollerscript", cursive;
+  font-size: 32px;
+  line-height: 1;
+  color: #253A96;
+}
+/* Triangle marks between each line, from the Hīkoi logo */
+#template-profile .hfh-ticker__mark {
+  display: inline-block;
+  width: 26px;
+  height: 26px;
+  margin: 0 28px;
+  background:
+    linear-gradient(135deg, #253A96 0 50%, transparent 50%) left top / 50% 50% no-repeat,
+    linear-gradient(-45deg, #4EFFE2 0 50%, transparent 50%) right bottom / 50% 50% no-repeat,
+    linear-gradient(45deg, #157DC0 0 50%, transparent 50%) left bottom / 50% 50% no-repeat;
+  animation: hfh-ticker-mark 6s ease-in-out infinite;
+}
+@keyframes hfh-ticker {
+  from { transform: translateX(0); }
+  to   { transform: translateX(-50%); }
+}
+@keyframes hfh-ticker-mark {
+  0%, 100% { transform: rotate(0deg); }
+  50%      { transform: rotate(90deg); }
+}
+@media (prefers-reduced-motion: reduce) {
+  #template-profile .hfh-ticker__track,
+  #template-profile .hfh-ticker__mark { animation: none; }
+}
+
+/* ---------- Main area: story left, donation card right ---------- */
+#template-profile main > section.content {
+  padding-top: 56px !important;
+  padding-bottom: 80px !important;
+}
+#template-profile main > section.content > .container {
+  max-width: 1180px;
+  width: 100%;
+  padding: 0 20px;
+}
+#template-profile main > section.content .row.vertical-align-top {
+  display: flex;
+  flex-wrap: nowrap;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 48px;
+  margin: 0;
+}
+/* Bootstrap's clearfix would act as extra flex items */
+#template-profile main > section.content .row.vertical-align-top::before,
+#template-profile main > section.content .row.vertical-align-top::after,
+#template-profile .profile-header .vertical-align.height-full::before,
+#template-profile .profile-header .vertical-align.height-full::after {
+  display: none !important;
+}
+#template-profile .profile-content {
+  flex: 1 1 auto;
+  width: auto;
+  max-width: 640px;
+  padding: 0 !important;
+  float: none;
+}
+
+/* Story */
+#template-profile .profileBlog .blog {
+  padding-top: 0 !important;
+}
+#template-profile .profileBlog .blog-center h3,
+#template-profile .profile-content h3 {
+  margin: 0 0 16px;
+  font-family: "protest-strike", "Protest Strike", sans-serif !important;
+  font-size: 26px !important;
+  line-height: 1.15;
+  color: #253A96 !important;
+  text-transform: uppercase;
+}
+#template-profile .profileBlog .blog-center p,
+#template-profile .profileBlog .blog-center span {
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.6;
+  color: #3A3A36;
+}
+#template-profile .profileBlog .blog-center p { margin: 0 0 14px; }
+#template-profile .profile-fitness-activity .height-40 { display: none; }
+#template-profile .profile-fitness-activity {
+  margin-bottom: 32px;
+  overflow: hidden;
+}
+#template-profile #fitnesschart,
+#template-profile #fitnesschart svg { max-width: 100%; }
+
+/* ---------- Donation card ---------- */
+#template-profile .profileSidebar {
+  flex: 0 0 440px;
+  width: 440px !important;
+  max-width: 100%;
+  margin-top: -228px !important;
+  padding: 0 !important;
+  float: none !important;
+  border-radius: 16px;
+  overflow: hidden;
+  background: #EFF7F9 !important;
+  box-shadow: 0 16px 40px rgba(16, 26, 72, 0.18);
+  z-index: 998;
+}
+
+/* Top - goal */
+#template-profile .profileSidebar .sidebar-top {
+  padding: 34px 36px 26px !important;
+  background: #253A96 !important;
+  border-radius: 0;
+}
+#template-profile .profileSidebar .sidebar-top h2 {
+  margin: 0 0 22px;
+  font-family: "protest-strike", "Protest Strike", sans-serif !important;
+  font-size: 28px !important;
+  line-height: 1.1;
+  color: #FFFFFF !important;
+  text-transform: uppercase;
+}
+#template-profile .profileSidebar .statistics {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  margin: 0 0 14px;
+}
+#template-profile .profileSidebar .statistics .stat-label {
+  float: none;
+  width: auto;
+  padding: 0;
+}
+#template-profile .profileSidebar .statistics .iveRaised { text-align: left !important; }
+#template-profile .profileSidebar .statistics .myGoal { text-align: right !important; }
+#template-profile .profileSidebar .statistics h4 {
+  margin: 0 0 2px !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #FFFFFF !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+#template-profile .profileSidebar .statistics h3,
+#template-profile .profileSidebar .statistics h3 strong {
+  margin: 0 !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 32px !important;
+  font-weight: 800 !important;
+  line-height: 1.1;
+  color: #FFFFFF !important;
+}
+#template-profile .profileSidebar .progress-wrap { padding: 0; }
+#template-profile .profileSidebar .progress {
+  height: 18px;
+  margin: 0;
+  border-radius: 20px;
+  background: #FFFFFF;
+  box-shadow: none;
+  overflow: hidden;
+}
+#template-profile .profileSidebar .progress-bar {
+  height: 100%;
+  background: #EDFF4E !important;
+  border-right: 2px solid #253A96;
+  box-shadow: none;
+}
+#template-profile .hfh-goal-note {
+  margin: 16px 0 0;
+  text-align: center;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #FFFFFF;
+}
+
+/* Form area */
+#template-profile #profileSponsorForm {
+  float: none;
+  width: 100%;
+  padding: 26px 32px 30px !important;
+  background: transparent !important;
+}
+#template-profile #ProfileDonationForm {
+  padding: 0 !important;
+  margin: 0;
+}
+
+/* Step tabs ($ / person / card) */
+#template-profile .sidebar-form-toggler-nav {
+  margin: 0 auto 22px;
+  max-width: 220px;
+}
+#template-profile #sidebar-form-toggler {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+}
+#template-profile #sidebar-form-toggler li {
+  flex: 1 1 0;
+  width: auto;
+  padding: 0 2px;
+  float: none;
+}
+#template-profile #sidebar-form-toggler a {
+  display: block;
+  padding: 6px 0 8px;
+  border: 0 !important;
+  border-bottom: 2px solid #D3DAEE !important;
+  border-radius: 0 !important;
+  background: none !important;
+  color: #B4BED6 !important;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.2;
+}
+#template-profile #sidebar-form-toggler a.active {
+  border-bottom: 3px solid #253A96 !important;
+  color: #253A96 !important;
+}
+
+/* Headings in the form */
+#template-profile #ProfileDonationForm h4 {
+  margin: 0 0 14px;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  color: #253A96 !important;
+  text-transform: none !important;
+  letter-spacing: 0 !important;
+}
+
+/* Dollar handles - stacked cards with the amount in a circle */
+#template-profile .donationHandlers {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 0 0 18px;
+}
+#template-profile .donationHandlers .copy-text,
+#template-profile .donationHandlers .arrow-top {
+  display: none !important;
+}
+#template-profile .donationHandlers .radio {
+  width: 100%;
+  margin: 0 !important;
+  padding: 0 !important;
+  float: none;
+  border: 0 !important;
+  background: none !important;
+}
+#template-profile .donationHandlers .radio-text {
+  display: block;
+  padding: 0;
+  border: 1px solid #8E9BD0;
+  border-radius: 14px;
+  background: transparent !important;
+  cursor: pointer;
+  text-decoration: none;
+  transition: border-color .2s, background-color .2s;
+}
+#template-profile .donationHandlers .radio-wrap {
+  display: flex !important;
+  align-items: center;
+  gap: 18px;
+  padding: 14px 16px;
+  text-align: left;
+}
+#template-profile .donationHandlers .radio-amount {
+  order: -1;
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  flex: 0 0 72px;
+  width: 72px;
+  height: 72px;
+  border: 3px solid #6F84C5;
+  border-radius: 50%;
+  background: transparent;
+  color: #253A96 !important;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  transition: background-color .2s, border-color .2s, color .2s;
+}
+#template-profile .donationHandlers .radio-amount span {
+  color: inherit !important;
+}
+#template-profile .donationHandlers .radio-copy {
+  display: block !important;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 17px;
+  font-weight: 400;
+  line-height: 1.3;
+  color: #253A96 !important;
+}
+#template-profile .donationHandlers .radio:hover .radio-text {
+  border-color: #253A96;
+  background: #FFFFFF !important;
+}
+#template-profile .donationHandlers .radio.selected .radio-text {
+  border-color: #253A96;
+  background: #FFFFFF !important;
+}
+#template-profile .donationHandlers .radio.selected .radio-amount {
+  border-color: #157DC0;
+  background: #157DC0;
+  color: #FFFFFF !important;
+}
+
+/* Own amount */
+#template-profile #ProfileDonationForm .input-group {
+  display: flex;
+  width: 100%;
+}
+#template-profile #ProfileDonationForm .input-group-addon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 4px 0 0 4px;
+  background: #253A96 !important;
+  color: #FFFFFF !important;
+  font-size: 18px;
+  font-weight: 800;
+}
+#template-profile #ProfileDonationForm .form-control,
+#template-profile #ProfileDonationForm #d_amount_free.bg-primary {
+  height: 46px;
+  border: 1px solid #A9B4D4 !important;
+  border-radius: 0 4px 4px 0;
+  background: #FFFFFF !important;
+  box-shadow: none !important;
+  color: #3A3A36 !important;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 17px;
+}
+#template-profile #ProfileDonationForm .form-control:focus {
+  border-color: #253A96 !important;
+  box-shadow: 0 0 0 3px rgba(78, 255, 226, 0.5) !important;
+}
+#template-profile #ProfileDonationForm .form-control::placeholder { color: #5C5D61; }
+
+/* Once / Monthly */
+#template-profile #donation_frequency_toggle {
+  display: flex;
+  margin: 0 !important;
+  padding: 4px !important;
+  border: 1.5px solid #253A96;
+  border-radius: 30px;
+  background: #FFFFFF;
+}
+#template-profile #donation_frequency_toggle li {
+  flex: 1 1 0;
+  width: auto;
+  margin: 0 !important;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 30px;
+  background: transparent !important;
+}
+#template-profile #donation_frequency_toggle li label {
+  display: block;
+  margin: 0;
+  padding: 8px 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 15px;
+  font-weight: 700;
+  color: #253A96;
+  cursor: pointer;
+}
+#template-profile #donation_frequency_toggle li.active {
+  background: #253A96 !important;
+}
+#template-profile #donation_frequency_toggle li.active label {
+  color: #FFFFFF;
+}
+
+/* Donate / Next buttons */
+#template-profile #ProfileDonationForm .btn-next,
+#template-profile #ProfileDonationForm button[type="submit"] {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 54px;
+  margin-top: 6px;
+  border: 0 !important;
+  border-radius: 40px !important;
+  background: #4EFFE2 !important;
+  color: #3A3A36 !important;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 16px !important;
+  font-weight: 800 !important;
+  letter-spacing: .1em;
+  text-transform: uppercase;
+  transition: background-color .2s, color .2s;
+}
+#template-profile #ProfileDonationForm .btn-next:hover,
+#template-profile #ProfileDonationForm .btn-next:focus-visible,
+#template-profile #ProfileDonationForm button[type="submit"]:hover {
+  background: #253A96 !important;
+  color: #FFFFFF !important;
+}
+
+/* Card logos + secure note (added by the footer script) */
+#template-profile .hfh-pay {
+  margin-top: 22px;
+  text-align: center;
+}
+#template-profile .hfh-pay__logos {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  font-size: 34px;
+  line-height: 1;
+}
+#template-profile .hfh-pay__logos .fa-cc-visa { color: #1A1F71; }
+#template-profile .hfh-pay__logos .fa-cc-mastercard { color: #EB001B; }
+#template-profile .hfh-pay__logos .fa-google-pay,
+#template-profile .hfh-pay__logos .fa-apple-pay { color: #111111; font-size: 40px; }
+#template-profile .hfh-pay__note {
+  margin: 12px 0 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 13px;
+  color: #3A3A36;
+}
+#template-profile .hfh-pay__note i {
+  margin-right: 8px;
+  color: #253A96;
+}
+
+/* ---------- Team ---------- */
+#template-profile #Members {
+  padding: 80px 0 !important;
+  background: #B2E2E8 !important;
+}
+#template-profile #Members h2,
+#template-profile #Donations h2 {
+  margin: 0 0 40px;
+  padding: 0 !important;
+  font-family: "protest-strike", "Protest Strike", sans-serif !important;
+  font-size: 42px !important;
+  line-height: 1.1;
+  text-transform: uppercase;
+}
+#template-profile #Members h2 { color: #253A96 !important; }
+#template-profile #MembersBlock,
+#template-profile #Donors {
+  height: auto !important;
+}
+#template-profile #MembersBlock {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+}
+#template-profile #MembersBlock .clear { display: none; }
+/* Funraisin lays these out with a grid script - put them back in the flow */
+#template-profile #MembersBlock .member,
+#template-profile #Donors .donation {
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+}
+#template-profile #MembersBlock .member {
+  flex: 0 0 256px;
+  width: 256px;
+  padding: 0 !important;
+  float: none;
+  text-decoration: none;
+}
+#template-profile #MembersBlock .member-filter { display: none; }
+#template-profile #MembersBlock .panel {
+  position: relative;
+  height: 100%;
+  margin: 0;
+  padding: 58px 22px 20px !important;
+  border: 0;
+  border-radius: 14px;
+  overflow: hidden;
+  background: #FFFFFF;
+  box-shadow: 0 8px 22px rgba(16, 26, 72, 0.12);
+  transition: transform .2s, box-shadow .2s;
+}
+#template-profile #MembersBlock .panel::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 40px;
+  background: #157DC0;
+}
+#template-profile #MembersBlock .member:hover .panel {
+  transform: translateY(-4px);
+  box-shadow: 0 14px 30px rgba(16, 26, 72, 0.18);
+}
+#template-profile #MembersBlock .profile-image-frame { padding-top: 0 !important; }
+#template-profile #MembersBlock .profile-image {
+  width: 84px !important;
+  height: 84px !important;
+  border-radius: 50%;
+  object-fit: cover;
+}
+#template-profile #MembersBlock h3 {
+  margin: 14px 0 16px;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #3A3A36 !important;
+  text-transform: none !important;
+}
+#template-profile #MembersBlock .profilename .col-sm-12 {
+  float: none;
+  padding: 0;
+}
+#template-profile #MembersBlock .progress {
+  display: block !important;
+  height: 12px;
+  margin: 0;
+  border: 1px solid #253A96;
+  border-radius: 20px;
+  background: #FFFFFF;
+  box-shadow: none;
+}
+#template-profile #MembersBlock .progress-bar {
+  background: #157DC0 !important;
+  box-shadow: none;
+}
+#template-profile #MembersBlock .row.text-left {
+  display: flex;
+  justify-content: flex-end;
+  margin: 12px 0 0;
+}
+#template-profile #MembersBlock .row.text-left > span {
+  float: none;
+  width: auto;
+  padding: 0;
+}
+#template-profile #MembersBlock .btn-tertiary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  min-width: 0 !important;
+  padding: 0 !important;
+  border: 2px solid #3A3A36 !important;
+  border-radius: 50% !important;
+  background: transparent !important;
+  color: #3A3A36 !important;
+  font-size: 14px;
+}
+
+/* ---------- Supporters ---------- */
+#template-profile #Donations {
+  margin: 0 !important;
+  padding: 80px 0 !important;
+  border: 0 !important;
+  background: #157DC0 !important;
+}
+#template-profile #Donations h2 { color: #EDFF4E !important; }
+#template-profile #Donors {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 22px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+#template-profile #Donors .donation {
+  flex: 0 0 218px;
+  width: 218px;
+  padding: 0 !important;
+  float: none;
+}
+#template-profile #Donors .donation-filter { display: none; }
+#template-profile #Donors .panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  margin: 0;
+  padding: 22px 16px 24px !important;
+  border: 0;
+  border-radius: 14px;
+  background: #FFFFFF;
+  text-align: center;
+}
+#template-profile #Donors .profile-image-wrapper,
+#template-profile #Donors .profile-image-wrapper img {
+  width: 84px !important;
+  height: 84px !important;
+  border-radius: 50%;
+  object-fit: cover;
+}
+/* Name, then amount, then message */
+#template-profile #Donors .profilename { display: contents; }
+#template-profile #Donors .profilename h3 { order: 2; }
+#template-profile #Donors .amount { order: 3; }
+#template-profile #Donors .profilename h3::after,
+#template-profile #MembersBlock h3::after { display: none !important; }
+#template-profile #Donors .profilename h3 {
+  margin: 14px 0 4px;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 18px !important;
+  font-weight: 700 !important;
+  color: #3A3A36 !important;
+  text-transform: none !important;
+}
+#template-profile #Donors .amount {
+  position: static !important;
+  width: auto !important;
+  height: auto !important;
+  margin: 0;
+  padding: 0;
+  border-radius: 0;
+  background: none !important;
+}
+#template-profile #Donors .amount p,
+#template-profile #Donors .amount b {
+  margin: 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 18px;
+  font-weight: 800;
+  color: #3A3A36 !important;
+}
+#template-profile #Donors .comments { order: 4; }
+#template-profile #Donors .comments p {
+  margin: 8px 0 0;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 15px;
+  line-height: 1.4;
+  color: #5C5D61;
+}
+
+/* Hide the gallery section when there are no photos */
+#template-profile #Gallery:not(:has(img)) {
+  display: none;
+}
+
+/* ---------- Laptop ---------- */
+@media (max-width: 1279px) {
+  #template-profile .profile-header { min-height: 600px !important; }
+  #template-profile .profile-header > .container,
+  #template-profile main > section.content > .container { padding: 0 32px; }
+  #template-profile .profile-header .profile-image-frame,
+  #template-profile .profile-header .profile-image {
+    width: 190px !important;
+    height: 190px !important;
+  }
+  #template-profile .funraisin-profile-header h1 { font-size: 36px !important; }
+  #template-profile .profileSidebar {
+    flex-basis: 400px;
+    width: 400px !important;
+  }
+  #template-profile .profileSidebar .sidebar-top { padding: 30px 28px 24px !important; }
+  #template-profile #profileSponsorForm { padding: 24px 24px 28px !important; }
+}
+
+/* ---------- Tablet (Funraisin mobile header) ---------- */
+@media (max-width: 1024px) {
+  #template-profile .profile-header {
+    min-height: 0 !important;
+    padding: 56px 0 120px;
+  }
+  #template-profile .profile-header .vertical-align.height-full {
+    flex-direction: row !important;
+    justify-content: center;
+    gap: 32px;
+  }
+  #template-profile .profile-header .col-sm-3,
+  #template-profile .profile-header .funraisin-profile-header {
+    margin: 0 !important;
+  }
+  #template-profile .profile-header .profile-image-frame,
+  #template-profile .profile-header .profile-image {
+    width: 170px !important;
+    height: 170px !important;
+  }
+  #template-profile main > section.content { padding-top: 0 !important; }
+  #template-profile main > section.content .row.vertical-align-top {
+    flex-direction: column;
+    align-items: center;
+    gap: 48px;
+  }
+  #template-profile .profileSidebar {
+    order: -1;
+    flex-basis: auto;
+    width: 100% !important;
+    max-width: 560px;
+    margin-top: -40px !important;
+  }
+  #template-profile .profile-content { max-width: 680px; width: 100%; }
+  #template-profile .hfh-ticker { height: 64px; }
+  #template-profile .hfh-ticker__item { font-size: 28px; }
+  #template-profile #Members,
+  #template-profile #Donations { padding: 64px 0 !important; }
+  #template-profile #Members h2,
+  #template-profile #Donations h2 { font-size: 36px !important; }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 767px) {
+  #template-profile .profile-header { padding: 40px 0 104px; }
+  #template-profile .profile-header .vertical-align.height-full {
+    flex-direction: column !important;
+    gap: 20px;
+    text-align: center;
+  }
+  #template-profile .profile-header .funraisin-profile-header {
+    flex-basis: auto;
+    text-align: center;
+  }
+  #template-profile .profile-header .profile-image-frame,
+  #template-profile .profile-header .profile-image {
+    width: 150px !important;
+    height: 150px !important;
+  }
+  #template-profile .profile-header .profile-image { border-width: 5px !important; }
+  #template-profile .funraisin-profile-header h1 { font-size: 32px !important; margin-bottom: 10px; }
+  #template-profile .funraisin-profile-header > p { font-size: 17px; margin-bottom: 18px; }
+  #template-profile .share-page-icons { justify-content: center; }
+  #template-profile .hfh-ticker { height: 56px; }
+  #template-profile .hfh-ticker__item { font-size: 24px; }
+  #template-profile .hfh-ticker__mark { width: 20px; height: 20px; margin: 0 18px; }
+  #template-profile main > section.content > .container { padding: 0 16px; }
+  #template-profile .profileSidebar { margin-top: -32px !important; border-radius: 14px; }
+  #template-profile .profileSidebar .sidebar-top { padding: 28px 22px 22px !important; }
+  #template-profile .profileSidebar .sidebar-top h2 { font-size: 24px !important; }
+  #template-profile .profileSidebar .statistics h3,
+  #template-profile .profileSidebar .statistics h3 strong { font-size: 28px !important; }
+  #template-profile #profileSponsorForm { padding: 22px 18px 26px !important; }
+  #template-profile .donationHandlers .radio-wrap { gap: 14px; padding: 12px; }
+  #template-profile .donationHandlers .radio-amount {
+    flex-basis: 60px;
+    width: 60px;
+    height: 60px;
+    font-size: 16px;
+  }
+  #template-profile .donationHandlers .radio-copy { font-size: 15px; }
+  #template-profile .profileBlog .blog-center h3,
+  #template-profile .profile-content h3 { font-size: 22px !important; }
+  #template-profile #Members,
+  #template-profile #Donations { padding: 48px 0 !important; }
+  #template-profile #Members h2,
+  #template-profile #Donations h2 { font-size: 30px !important; margin-bottom: 28px; }
+  #template-profile #MembersBlock .member { flex-basis: 100%; width: 100%; max-width: 320px; }
+  #template-profile #Donors { gap: 14px; }
+  #template-profile #Donors .donation { flex: 0 0 calc(50% - 7px); width: calc(50% - 7px); }
+  #template-profile #Donors .panel { padding: 18px 10px 20px !important; }
+  #template-profile #Donors .profile-image-wrapper,
+  #template-profile #Donors .profile-image-wrapper img { width: 64px !important; height: 64px !important; }
+  #template-profile #Donors .profilename h3,
+  #template-profile #Donors .amount p { font-size: 16px !important; }
+  #template-profile #Donors .comments p { font-size: 14px; }
+}

@@ -2341,3 +2341,19 @@ margin-top: 3px;
     font-size: 17px;
     color: white;
 }
+
+#tabupdates .btn.btn-secondary {
+   background: #4FFFE2 !important;
+    border-color: var(--White, #FFF) !important;
+    color: var(--White, #000) !important;
+}
+#tabupdates .btn.btn-secondary:hover {
+   background: #4FFFE2 !important;
+    border-color: var(--White, #FFF) !important;
+    color: var(--White, #000) !important;
+}
+
+#tabupdates .btn.btn-secondary .caret {
+       margin-left: 6px;
+}
+

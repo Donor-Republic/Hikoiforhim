@@ -2128,6 +2128,11 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   padding: 0 !important;
   float: none;
 }
+
+#MembersBlock > a > div.panel.p20 > div.row.text-left > span.col-sm-3 {
+   text-align: right;
+}
+
 #template-profile #Donors .donation-filter { display: none; }
 #template-profile #Donors .panel {
   display: flex;

@@ -2066,7 +2066,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 }
 #template-profile #MembersBlock .row.text-left > span {
   float: none;
-  width: auto;
+  width: 100%;
   padding: 0;
 }
 #template-profile .hfh-member__raised {

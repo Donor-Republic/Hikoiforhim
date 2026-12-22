@@ -2129,6 +2129,10 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   float: none;
 }
 
+#popup > div > div > div.col-sm-4 > h2 {
+   color: white;
+}
+
 #MembersBlock > a > div.panel.p20 > div.row.text-left > span.col-sm-3 {
    text-align: right;
 }

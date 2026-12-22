@@ -1354,7 +1354,7 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
 
 /* Default profile image (hands artwork) - show in full, no circle crop.
    Uploaded photos keep the round crop. */
-#template-profile img.profile-image[src*="9c28f869d94450f9cff25585c282817c"] {
+#template-profile img.profile-image[src*="9c28f869d94450f9cff25585c282817c"], .profile-image-wrapper img[src*="9c28f869d94450f9cff25585c282817c"] {
   border-radius: 0 !important;
   object-fit: contain !important;
 }

@@ -2330,3 +2330,14 @@ body.hfh-scrolled .funraisin-desktop-nav .funraisin-primary-nav { margin-top: 10
   #template-profile #Donors .amount p { font-size: 16px !important; }
   #template-profile #Donors .comments p { font-size: 14px; }
 }
+
+#LightboxDonation .donation .amount {
+       width: 50px;
+    height: 50px;
+}
+
+#LightboxDonation .donation .amount p {
+margin-top: 3px;
+    font-size: 17px;
+    color: white;
+}

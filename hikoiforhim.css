@@ -2357,3 +2357,747 @@ margin-top: 3px;
        margin-left: 6px;
 }
 
+/* =====================================================
+  Fundraiser dashboard (/login/...)
+ 
+   ===================================================== */
+
+/* ---------- Header ---------- */
+.loggedin-header {
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 90px 0 110px !important;
+}
+/* No cover photo upload - the tile background stays */
+.loggedin-header .cover-image-upload { display: none !important; }
+
+.loggedin-header > .container {
+  width: min(1120px, 100% - 40px) !important;
+  max-width: none;
+  padding: 0 !important;
+}
+.loggedin-header .container > .vertical-align {
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  gap: 48px;
+  height: auto !important;
+}
+.loggedin-header .col-sm-3 {
+  flex: 0 0 230px;
+  width: 230px !important;
+  padding: 0 !important;
+  float: none !important;
+}
+
+/* Profile picture - round, navy camera badge like the profile page */
+.loggedin-header .profile-image-frame {
+  position: relative;
+  width: 230px;
+  height: 230px;
+  margin: 0;
+}
+.loggedin-header .profile-image-preview { width: 100%; height: 100%; }
+.loggedin-header .profile-image {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+  border: 0 !important;
+  border-radius: 50%;
+}
+.loggedin-header .profile-image-upload {
+  position: absolute !important;
+  top: auto !important;
+  right: 8px !important;
+  bottom: 8px !important;
+  left: auto !important;
+  z-index: 3;
+  width: auto !important;
+  margin: 0 !important;
+  padding: 0 !important;
+}
+.loggedin-header .profile-image-upload .btn.btn-primary {
+  display: flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 48px !important;
+  height: 48px !important;
+  min-width: 0 !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 3px solid #FFFFFF !important;
+  border-radius: 50% !important;
+  background: #253A96 !important;
+  box-shadow: 0 4px 12px rgba(16, 26, 72, 0.25);
+  color: #FFFFFF !important;
+  font-size: 19px !important;
+  line-height: 1 !important;
+  transition: background-color .2s, transform .2s;
+}
+.loggedin-header .profile-image-upload .btn.btn-primary i { color: #FFFFFF !important; }
+.loggedin-header .profile-image-upload .btn.btn-primary:hover,
+.loggedin-header .profile-image-upload .btn.btn-primary:focus-visible {
+  background: #157DC0 !important;
+  transform: scale(1.06);
+}
+
+/* Default profile image (hands artwork) - show in full, no circle crop */
+.loggedin-header img.profile-image[src*="9c28f869d94450f9cff25585c282817c"] {
+  border-radius: 0 !important;
+  object-fit: contain;
+}
+
+/* Text side: name + your page on the left, raised box + share on the right */
+.loggedin-header .col-sm-9 {
+  flex: 1 1 auto;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 220px;
+  column-gap: 48px;
+  align-items: start;
+  width: auto !important;
+  padding: 0 !important;
+  float: none !important;
+}
+.loggedin-header .col-sm-9 > .row { display: contents; }
+.loggedin-header .col-sm-9 > .row::before,
+.loggedin-header .col-sm-9 > .row::after { display: none; }
+.loggedin-header .col-sm-9 > .row > div {
+  width: auto !important;
+  padding: 0 !important;
+  float: none !important;
+}
+.loggedin-header .profile-header-title    { grid-area: 1 / 1 / 3 / 2; align-self: end; }
+.loggedin-header .profile-header-raised   { grid-area: 1 / 2; }
+.loggedin-header .profile-header-goal     { grid-area: 2 / 2; }
+.loggedin-header .profile-header-yourpage { grid-area: 3 / 1; margin-top: 22px; }
+.loggedin-header .profile-header-share    { grid-area: 3 / 2; margin-top: 22px; display: block !important; }
+.loggedin-header .profile-header-event    { display: none !important; }
+
+/* Name */
+.loggedin-header .profile-header-title h1 {
+  margin: 0 !important;
+  font-family: "protest-strike", "Protest Strike", sans-serif !important;
+  font-size: 40px !important;
+  font-weight: 400 !important;
+  line-height: 1.05 !important;
+  color: #253A96 !important;
+  text-transform: uppercase;
+  overflow-wrap: anywhere;
+}
+
+/* Raised box - navy card */
+.loggedin-header .profile-header-raised,
+.loggedin-header .profile-header-goal {
+  background: #253A96;
+  color: #FFFFFF;
+  text-align: center;
+}
+.loggedin-header .profile-header-raised {
+  padding: 24px 16px 2px !important;
+  border-radius: 10px 10px 0 0;
+}
+.loggedin-header .profile-header-goal {
+  padding: 2px 16px 24px !important;
+  border-radius: 0 0 10px 10px;
+}
+.loggedin-header .profile-header-raised h1 {
+  margin: 0 !important;
+  font-family: "protest-strike", "Protest Strike", sans-serif !important;
+  font-size: 38px !important;
+  font-weight: 400 !important;
+  line-height: 1 !important;
+  color: #FFFFFF !important;
+}
+.loggedin-header .profile-header-goal span {
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 600;
+  line-height: 1.35;
+  color: #FFFFFF !important;
+}
+
+/* Your page - URL box with a navy link button */
+.loggedin-header .profile-header-yourpage p {
+  margin: 0 0 8px;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 14px;
+  font-weight: 700;
+  color: #253A96 !important;
+}
+.loggedin-header .profile-header-yourpage .input-group {
+  display: flex;
+  align-items: center;
+  width: 100%;
+  max-width: 380px;
+  padding: 4px 4px 4px 0;
+  border: 2px solid #253A96;
+  border-radius: 8px;
+  background: #FFFFFF;
+}
+.loggedin-header #personalpageurl {
+  flex: 1 1 auto;
+  min-width: 0;
+  height: 34px;
+  padding: 0 12px;
+  border: 0 !important;
+  box-shadow: none !important;
+  background: transparent !important;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 14px;
+  color: #3A3A36 !important;
+}
+.loggedin-header .profile-header-yourpage .input-group-addon {
+  display: flex;
+  flex: 0 0 34px;
+  width: 34px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 50% !important;
+  background: #253A96 !important;
+  transition: background-color .2s;
+}
+.loggedin-header .profile-header-yourpage .input-group-addon:hover { background: #157DC0 !important; }
+.loggedin-header .profile-header-yourpage .input-group-addon a {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  font-size: 0;
+  text-decoration: none;
+}
+.loggedin-header .profile-header-yourpage .input-group-addon a span { display: none; }
+.loggedin-header .profile-header-yourpage .input-group-addon a::before {
+  content: "\f0c1";
+  font-family: "Font Awesome 6 Free";
+  font-weight: 900;
+  font-size: 15px;
+  color: #EDFF4E;
+}
+
+/* Share icons - yellow circles, as on the profile page */
+.loggedin-header .share-page-icons {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 10px;
+}
+.loggedin-header .share-page-icons::before {
+  content: "Share my page";
+  flex: 0 0 100%;
+  margin-bottom: -2px;
+  font-family: "Open Sans", Arial, sans-serif;
+  font-size: 14px;
+  font-weight: 700;
+  color: #253A96;
+}
+.loggedin-header .share-page-icons .btn-social {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  margin: 0 !important;
+  padding: 0;
+  border: 0 !important;
+  border-radius: 50% !important;
+  background: #EDFF4E !important;
+  color: #253A96 !important;
+  font-size: 14px !important;
+  line-height: 1;
+  transition: background-color .2s, color .2s, transform .2s;
+}
+.loggedin-header .share-page-icons .btn-social i { color: inherit !important; }
+.loggedin-header .share-page-icons .btn-social:hover,
+.loggedin-header .share-page-icons .btn-social:focus-visible {
+  background: #253A96 !important;
+  color: #EDFF4E !important;
+  transform: translateY(-2px);
+}
+.loggedin-header .share-page-icons .share-twitter i::before { content: "\e61b"; }
+.loggedin-header .profile-header-share .spacer20 { display: none; }
+
+/* ---------- My Achievements ---------- */
+.sec-badges {
+  padding: 80px 0 !important;
+  background: #157DC0;
+}
+.sec-badges .container {
+  width: min(760px, 100% - 40px) !important;
+  margin: 0 auto;
+  padding: 36px 40px 40px !important;
+  border-radius: 16px;
+  background: #FFFFFF;
+  box-shadow: 0 10px 30px rgba(16, 26, 72, 0.15);
+}
+.sec-badges .sec-title {
+  margin: 0 0 26px !important;
+  font-family: "protest-strike", "Protest Strike", sans-serif !important;
+  font-size: 26px !important;
+  font-weight: 400 !important;
+  color: #253A96 !important;
+  text-align: center;
+  text-transform: uppercase;
+}
+.badges-slider { position: relative; }
+.badges-nav { display: none; }
+.sec-badges .row {
+  display: flex !important;
+  justify-content: center;
+  gap: 24px;
+  margin: 0 !important;
+}
+.sec-badges .row::before,
+.sec-badges .row::after { display: none; }
+.sec-badges .col {
+  flex: 1 1 0;
+  min-width: 0;
+  max-width: 110px;
+  padding: 0 !important;
+  text-align: center;
+}
+.sec-badges .col img {
+  display: block;
+  width: 100%;
+  max-width: 100px;
+  height: auto;
+  margin: 0 auto 12px;
+}
+.sec-badges .col h4 {
+  margin: 0 !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 400 !important;
+  line-height: 1.4 !important;
+  color: #3A3A36 !important;
+  text-transform: none !important;
+}
+
+/* ---------- My Page / My Team / My Account tabs ---------- */
+#content-main > .height-20 { display: none; }
+.funraisin-page-loggedin-toggle {
+  margin: 0 !important;
+  padding: 56px 0 0 !important;
+  border: 0 !important;
+  background: #FFFFFF;
+}
+.funraisin-page-loggedin-toggle .navbar {
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  min-height: 0;
+  margin: 0 !important;
+  border: 0 !important;
+}
+.funraisin-page-loggedin-toggle .navbar::before,
+.funraisin-page-loggedin-toggle .navbar::after { display: none; }
+.funraisin-page-loggedin-toggle .navbar li { float: none !important; }
+.funraisin-page-loggedin-toggle .navbar a {
+  display: block;
+  min-width: 145px;
+  padding: 8px 12px !important;
+  border: 0 !important;
+  border-bottom: 3px solid #8E9BD0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 17px !important;
+  font-weight: 600 !important;
+  color: #5C5D61 !important;
+  text-align: center;
+  text-transform: none !important;
+  transition: color .2s, border-color .2s;
+}
+.funraisin-page-loggedin-toggle .navbar a:hover,
+.funraisin-page-loggedin-toggle .navbar a.active {
+  border-bottom-color: #253A96 !important;
+  color: #253A96 !important;
+}
+.funraisin-page-loggedin-toggle .navbar a.active { font-weight: 700 !important; }
+/* Icons off - text tabs only */
+.funraisin-page-loggedin-toggle .navbar a span { display: none !important; }
+
+/* Link bar under the tabs */
+.funraisin-page-nav {
+  padding: 0 !important;
+  background: #FFFFFF;
+}
+.funraisin-page-nav .navbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 6px 26px;
+  min-height: 0;
+  margin: 24px 0 44px !important;
+  border: 0 !important;
+}
+.funraisin-page-nav .navbar::before,
+.funraisin-page-nav .navbar::after { display: none; }
+.funraisin-page-nav .navbar li { float: none !important; }
+.funraisin-page-nav .navbar a {
+  padding: 0 !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  background: none !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #3A3A36 !important;
+  text-transform: none !important;
+}
+.funraisin-page-nav .navbar a span { color: inherit !important; }
+.funraisin-page-nav .navbar a:hover,
+.funraisin-page-nav .navbar a.active { color: #253A96 !important; }
+.funraisin-page-nav .navbar a:hover span { text-decoration: underline; text-underline-offset: 3px; }
+
+/* ---------- Dashboard boxes ---------- */
+.dash-features { padding: 0 0 80px; background: #FFFFFF; }
+.dash-features .container::before,
+.dash-features .container::after { display: none; }
+.dash-features .container {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 36px;
+  width: min(980px, 100% - 40px) !important;
+  margin: 0 auto;
+  padding: 0 !important;
+}
+/* Order as in the design: Log, Resources, Facebook group, Rewards */
+.dash-features .dash-box--dark:not(.dash-box--rewards) { order: 3; }
+.dash-features .dash-box:not(.dash-box--dark):not(.dash-box--resources) { order: 1; }
+.dash-features .dash-box--resources { order: 2; }
+.dash-features .dash-box--rewards { order: 4; }
+
+.dash-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  overflow: hidden;
+  padding: 40px 32px;
+  border-radius: 16px;
+  background: #B2E2E8;
+  color: #253A96;
+  font-family: "Open Sans", Arial, sans-serif;
+  text-align: center;
+}
+/* Heading first, then picture, then text and button */
+.dash-box__body { display: contents; }
+.dash-box h2 {
+  order: 1;
+  margin: 0 !important;
+  font-family: "protest-strike", "Protest Strike", sans-serif !important;
+  font-size: 30px !important;
+  font-weight: 400 !important;
+  line-height: 1.1 !important;
+  color: #253A96 !important;
+  text-transform: uppercase !important;
+}
+.dash-box__img { order: 2; }
+.dash-box p {
+  order: 3;
+  margin: 0;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 15px;
+  color: #3A3A36;
+}
+.dash-box .btn { order: 4; margin-top: auto; }
+.dash-box__img img {
+  display: block;
+  width: 210px;
+  max-width: 100%;
+  height: auto;
+  aspect-ratio: 1 / 1;
+  object-fit: contain;
+}
+
+/* Buttons - yellow pill, navy text */
+.dash-box .btn,
+.dash-box .btn.btn-primary,
+.dash-box .btn.btn-secondary {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 0 !important;
+  padding: 11px 26px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #EDFF4E !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 14px !important;
+  font-weight: 800 !important;
+  letter-spacing: .06em;
+  line-height: 1.2 !important;
+  color: #253A96 !important;
+  text-transform: uppercase !important;
+  transition: background-color .2s, color .2s, transform .2s;
+}
+.dash-box .btn:hover,
+.dash-box .btn:focus-visible {
+  background: #253A96 !important;
+  color: #EDFF4E !important;
+  transform: translateY(-2px);
+}
+
+/* Facebook group - photo across the top, navy button */
+.dash-box--dark:not(.dash-box--rewards) { padding-top: 0; }
+.dash-box--dark:not(.dash-box--rewards) .dash-box__img {
+  order: 0;
+  width: calc(100% + 64px);
+  margin: 0 -32px 6px;
+  aspect-ratio: 468 / 220;
+  background: #D3DAEE;
+}
+.dash-box--dark:not(.dash-box--rewards) .dash-box__img img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+.dash-box--dark:not(.dash-box--rewards) .btn {
+  background: #253A96 !important;
+  color: #FFFFFF !important;
+}
+.dash-box--dark:not(.dash-box--rewards) .btn i {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #EDFF4E;
+  color: #253A96;
+  font-size: 13px;
+}
+.dash-box--dark:not(.dash-box--rewards) .btn:hover {
+  background: #157DC0 !important;
+  color: #FFFFFF !important;
+}
+
+/* My Rewards - heading, line of thanks, two rewards side by side */
+.dash-box--rewards {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-areas:
+    "title title"
+    "thanks thanks"
+    "img1 img2"
+    "text1 text2";
+  column-gap: 24px;
+  row-gap: 14px;
+  justify-items: center;
+  align-content: start;
+}
+.dash-box--rewards .dash-box__body > div:not(.dash-reward__img),
+.dash-box--rewards .dash-reward__next { display: contents; }
+.dash-box--rewards h2 { grid-area: title; }
+.dash-box--rewards h3 {
+  grid-area: thanks;
+  margin: 0 0 10px !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  color: #3A3A36 !important;
+  text-transform: none !important;
+}
+.dash-box--rewards .dash-box__body .dash-reward__img { grid-area: img1; }
+.dash-box--rewards .dash-box__body p { grid-area: text1; }
+.dash-box--rewards .dash-reward__next .dash-reward__img { grid-area: img2; }
+.dash-box--rewards .dash-reward__next p { grid-area: text2; }
+.dash-box--rewards p {
+  font-size: 15px;
+  font-weight: 700;
+  line-height: 1.35;
+  color: #253A96;
+}
+.dash-reward__img {
+  width: 100%;
+  max-width: 150px;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #FFFFFF;
+}
+.dash-reward__img img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* ---------- Tablet ---------- */
+@media (max-width: 1024px) {
+  .loggedin-header .container > .vertical-align { gap: 32px; }
+  .loggedin-header .col-sm-3 { flex-basis: 170px; width: 170px !important; }
+  .loggedin-header .profile-image-frame { width: 170px; height: 170px; }
+  .loggedin-header .col-sm-9 { grid-template-columns: minmax(0, 1fr) 200px; column-gap: 28px; }
+  .loggedin-header .profile-header-title h1 { font-size: 32px !important; }
+  .dash-box h2 { font-size: 26px !important; }
+}
+
+/* ---------- Phone ---------- */
+@media (max-width: 767px) {
+  .loggedin-header { padding: 40px 0 48px !important; }
+  .loggedin-header .container > .vertical-align {
+    flex-direction: column;
+    align-items: center !important;
+    gap: 20px;
+  }
+  .loggedin-header .col-sm-3 { flex: 0 0 auto; width: 160px !important; }
+  .loggedin-header .profile-image-frame { width: 160px; height: 160px; }
+  .loggedin-header .profile-image-upload { right: 2px !important; bottom: 2px !important; }
+  .loggedin-header .profile-image-upload .btn.btn-primary {
+    width: 40px !important;
+    height: 40px !important;
+    font-size: 16px !important;
+  }
+  .loggedin-header .col-sm-9 {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    width: 100% !important;
+    text-align: center;
+  }
+  .loggedin-header .col-sm-9 > .row > div { grid-area: auto !important; margin-top: 0 !important; }
+  .loggedin-header .profile-header-title { margin-bottom: 18px !important; }
+  .loggedin-header .profile-header-title h1 { font-size: 30px !important; text-align: center !important; }
+  .loggedin-header .profile-header-raised,
+  .loggedin-header .profile-header-goal { width: min(260px, 100%) !important; }
+  .loggedin-header .col-sm-9 > .row > .profile-header-yourpage { width: 100% !important; margin-top: 24px !important; }
+  .loggedin-header .profile-header-yourpage .input-group { max-width: none; }
+  .loggedin-header .col-sm-9 > .row > .profile-header-share { margin-top: 20px !important; }
+  .loggedin-header .share-page-icons { justify-content: center; gap: 12px; }
+  .loggedin-header .share-page-icons .btn-social { width: 40px; height: 40px; font-size: 17px !important; }
+
+  /* Achievements - swipe two at a time with arrows */
+  .sec-badges { padding: 40px 0 !important; }
+  .sec-badges .container { padding: 28px 12px 26px !important; }
+  .sec-badges .sec-title { font-size: 24px !important; margin-bottom: 20px !important; }
+  .sec-badges .row {
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    justify-content: flex-start !important;
+    flex-wrap: nowrap !important;
+    gap: 0 !important;
+    margin: 0 40px !important;
+  }
+  .sec-badges .row::-webkit-scrollbar { display: none; }
+  .sec-badges .col {
+    flex: 0 0 50% !important;
+    max-width: 50% !important;
+    padding: 0 8px !important;
+    scroll-snap-align: start;
+  }
+  .sec-badges .col img { max-width: 96px; }
+  .badges-nav {
+    position: absolute;
+    top: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 36px;
+    height: 36px;
+    padding: 0;
+    border: 0;
+    border-radius: 50%;
+    background: #253A96;
+    color: #FFFFFF;
+    font-size: 14px;
+    cursor: pointer;
+  }
+  .badges-nav:disabled { opacity: .25; cursor: default; }
+  .badges-prev { left: 0; }
+  .badges-next { right: 0; }
+
+  /* Tabs */
+  .funraisin-page-loggedin-toggle { padding-top: 32px !important; }
+  .funraisin-page-loggedin-toggle .container { padding: 0 12px !important; }
+  .funraisin-page-loggedin-toggle .navbar { flex-wrap: nowrap !important; gap: 10px; }
+  .funraisin-page-loggedin-toggle .navbar li { flex: 1 1 0; min-width: 0; max-width: 130px; }
+  .funraisin-page-loggedin-toggle .navbar a {
+    width: 100%;
+    min-width: 0;
+    padding: 8px 4px !important;
+    font-size: 15px !important;
+    white-space: nowrap;
+  }
+  .funraisin-page-nav .navbar { gap: 10px 20px; margin: 18px 16px 28px !important; }
+
+  /* Boxes - one column */
+  .dash-features { padding-bottom: 48px; }
+  .dash-features .container { grid-template-columns: 1fr; gap: 24px; }
+  .dash-box { padding: 32px 22px; }
+  .dash-box--dark:not(.dash-box--rewards) { padding-top: 0; }
+  .dash-box--dark:not(.dash-box--rewards) .dash-box__img { width: calc(100% + 44px); margin: 0 -22px 6px; }
+  .dash-box h2 { font-size: 26px !important; }
+  .dash-box__img img { width: 170px; }
+  .dash-reward__img { max-width: 120px; }
+}
+
+/* Team dashboard - share icons line up left (Funraisin right-aligns them) */
+.loggedin-header .profile-header-share {
+  justify-content: flex-start !important;
+  text-align: left !important;
+}
+.loggedin-header .profile-header-share .share-page-icons { justify-content: flex-start; }
+@media (max-width: 767px) {
+  .loggedin-header .profile-header-share { text-align: center !important; }
+  .loggedin-header .profile-header-share .share-page-icons { justify-content: center; }
+}
+
+/* ---------- Inner pages (My Account, My Donations, Get Support, Edit My Page...) ---------- */
+body[class*="template-login"] #content-main > .content h2,
+body[class*="template-login"] #content-main > .content h3.text-center {
+  color: #253A96 !important;
+}
+/* Update Account / Reset Password / Your History - pill tabs */
+#content-main .account-tabs #myTab {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0 24px;
+  border: 0 !important;
+}
+#content-main .account-tabs #myTab::before,
+#content-main .account-tabs #myTab::after { display: none; }
+#content-main .account-tabs #myTab > li,
+#content-main .account-tabs #myTab > li > h3 {
+  float: none;
+  margin: 0 !important;
+  padding: 0 !important;
+  border: 0 !important;
+  background: none !important;
+  font-size: 15px !important;
+  line-height: 1.2 !important;
+  opacity: 1 !important;
+}
+#content-main .account-tabs #myTab > li a {
+  margin: 0 !important;
+  padding: 10px 22px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: #B2E2E8 !important;
+  font-family: "Open Sans", Arial, sans-serif !important;
+  font-size: 15px !important;
+  font-weight: 700 !important;
+  color: #253A96 !important;
+  text-transform: none !important;
+  display: block;
+  opacity: 1 !important;
+  transition: background-color .2s, color .2s;
+}
+#content-main .account-tabs #myTab > li a:hover { background: #EDFF4E !important; }
+#content-main .account-tabs #myTab > li.active a {
+  background: #253A96 !important;
+  color: #FFFFFF !important;
+}
+
+/* Log activity box - round picture, as in the design */
+.dash-features .dash-box:not(.dash-box--dark):not(.dash-box--resources) .dash-box__img img {
+  border-radius: 50%;
+  object-fit: cover;
+}
